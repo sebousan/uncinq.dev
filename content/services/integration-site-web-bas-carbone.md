@@ -46,6 +46,7 @@ blocks:
     background: true
     direction: rtl
     image:
+      class: filter
       src: https://res.cloudinary.com/uncinq/image/upload/v1758116598/179.Planet_kydicb.svg
     text: >-
       ### Éco-conception
