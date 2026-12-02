@@ -4,4 +4,5 @@ cta:
   title: En savoir plus sur Hugolify
   text: En savoir plus
   blank: false
+  link: true
   url: /notre-solution-et-produits/hugolify/
