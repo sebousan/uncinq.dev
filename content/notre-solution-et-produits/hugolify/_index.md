@@ -53,15 +53,13 @@ blocks:
         text: Un site Web fait pour durer, intemporel.
         icon: clock-history
 
-  - type: figure
+  - type: embed
     background: true
     grid: medium
     offset: center
-    figure:
-      screenshot: true
-      src: https://res.cloudinary.com/uncinq/image/upload/v1794995524/screenshot-hugolify-home_pl9a2y.png
-      alt: Capture d’écran du site Hugolify
-      legend: Site Web de Hugolify
+    embed: <iframe width="560" height="315"
+      src="https://www.youtube.com/embed/m-yI8IIFog0" title="What is Hugolify? Explained in 3 minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write;
+      encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     footing:
       ctas:
         - blank: true
@@ -124,6 +122,15 @@ blocks:
           blank: true
           text: Voir le site de Sveltia CMS
           url: https://sveltiacms.app/
+      - title: Socle
+        text: Un design system modulaire, performant et éco-conçu pour construire rapidement et facilement un site Web de grande qualité.
+        image:
+          src: https://res.cloudinary.com/uncinq/image/upload/v1796218493/logo-Socle_i6vwbt.svg
+          isLogo: true
+        cta:
+          blank: true
+          text: Voir le site de Socle
+          url: https://socle.uncinq.dev/
 
   - type: selected-casestudies
     section: casestudies
