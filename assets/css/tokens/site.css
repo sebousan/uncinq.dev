@@ -2,11 +2,10 @@
 /*
  * Un Cinq dark scheme — fixed, not a dark mode.
  *
- * NOT IN USE YET. This site still builds on the v1 stack (hugolify-theme +
- * SASS), where nothing imports this file; it is here so the palette is ready
- * the day the site moves to hugolify-theme/v2 + hugolify-theme-design-system.
- * Until then the dark palette lives in assets/sass/abstracts/_variables-site.sass,
- * and the two have to be changed together.
+ * Read by the v2 stack (hugolify-theme/v2 + hugolify-theme-design-system),
+ * which imports it after the theme's tokens. The v1 stack (hugolify-theme +
+ * SASS) does not: its palette lives in assets/sass/abstracts/_variables-site.sass,
+ * and the two have to be changed together while both run.
  *
  * The site is dark whatever the visitor's OS says, so the palette is declared on
  * :root once and nothing here sits behind prefers-color-scheme. The theme
@@ -18,9 +17,8 @@
  * Values come from the SASS site variables, kept exact: the design system's
  * gray ramp has no rung at #111111.
  *
- * What is NOT here: shape (radius, button padding), header, footer, hero and
- * menu surfaces, and everything under assets/sass/site/. Those are the rest of
- * the migration.
+ * Values the tokens cannot say (layout, a value tied to one context) are in
+ * assets/css/site.css, the v2 counterpart of assets/sass/site/.
  */
 @layer tokens {
   :root {
@@ -40,7 +38,7 @@
     --color-text-muted: oklch(74.12% 0 0); /* #ababab — $text-muted */
     /* Anything printed on a muted surface: inline code, status badges,
        keyfeature alerts. Upstream it assumes the surface is pale. */
-    --color-text-on-muted: var(--color-white);
+    --color-on-muted: var(--color-white);
     --form-color-background: oklch(21.78% 0 0); /* #1a1a1a */
 
     /* ── Light family ─────────────────────────────────────────────────
@@ -52,7 +50,7 @@
     --color-light-hover: oklch(25.2% 0 0); /* #222222 */
     --color-light-muted: oklch(20.9% 0 0); /* #181818 — $tertiary */
     --color-light-strong: oklch(32.11% 0 0); /* #333333 */
-    --color-text-on-light: var(--color-white);
+    --color-on-light: var(--color-white);
 
     /* ── Brand ────────────────────────────────────────────────────────
        White here, where the theme's baseline is black. Everything that
@@ -63,12 +61,108 @@
     --color-brand-hover: var(--color-gray-200);
     --color-brand-muted: oklch(from var(--color-white) l c h / 0.1); /* surtitle badge */
     --color-brand-strong: var(--color-white);
-    --color-text-on-accent: var(--color-black);
-    --color-text-on-brand: var(--color-black);
+    --color-on-accent: var(--color-black);
+    --color-on-brand: var(--color-black);
 
     /* ── Components ───────────────────────────────────────────────────
        The theme turns a page card cream under the pointer; on this ground
        it steps up the dark ramp instead. */
     --page-color-background-hover: var(--color-background-muted-hover);
+
+    /* ── Type ─────────────────────────────────────────────────────────
+       Paragraphs and list items at a fixed 18px (li, p { 1.125rem } in v1),
+       nav links with them. */
+    --font-size-text: var(--size-18);
+    /* Bootstrap's responsive sizes, exact: they grow with the viewport and
+       stop at their full size from 1200px */
+    --font-size-heading-01: min(calc(1.4375rem + 2.25vw), var(--size-50));
+    --font-size-heading-02: min(calc(1.375rem + 1.5vw), var(--size-40));
+    --font-size-heading-03: min(calc(1.3rem + 0.6vw), var(--size-28));
+    --heading-margin-block-end: min(calc(1.375rem + 1.5vw), var(--size-40));
+    --heading-surtitle-margin-block-end: var(--size-10);
+    --nav-font-size: var(--size-18);
+    --nav-line-height: var(--line-height-normal);
+    --nav-link-padding-block: var(--size-8);
+    --nav-link-padding-inline: var(--size-16);
+
+    /* ── Shape ────────────────────────────────────────────────────────
+       $border-radius: 2rem made every button and badge a pill. Buttons
+       keep Bootstrap's 1.5 line height and $btn-padding-x 1.5rem. */
+    --radius-control: var(--radius-2xl);
+    --btn-line-height: var(--line-height-normal);
+    --btn-padding-block: var(--size-16);
+    --btn-padding-inline: var(--size-24);
+    --surtitle-font-weight: var(--font-weight-medium);
+    --surtitle-line-height: var(--line-height-none);
+    --surtitle-padding-inline: 1em;
+
+    /* ── Surfaces ─────────────────────────────────────────────────────
+       Header and footer have no ground of their own: the page shows
+       through, as $header-background-color and $footer-background-color
+       transparent did. The bar is 8px above and below a 48px button. */
+    --header-color-background: transparent;
+    --header-padding-block: var(--size-8);
+    --header-shadow: none;
+    --footer-color-background: transparent;
+    --footer-padding-block: var(--block-padding-block);
+
+    /* ── Rhythm ───────────────────────────────────────────────────────
+       Bootstrap's 24px gutter between columns. Blocks are 5rem apart
+       ($global-spacing, responsive as Bootstrap sized it), and two blocks
+       of the same ground keep both paddings: v1 never merged them. */
+    --gap: var(--size-24);
+    --block-padding-block: min(calc(1.625rem + 4.5vw), var(--size-80));
+    --block-theme-padding-top: var(--block-padding-block);
+    --hero-padding-block: var(--block-padding-block);
+    /* A hero is as tall as its content, 400px at least */
+    --hero-height: auto;
+    --hero-min-height: 25rem;
+    /* Under a block heading: Bootstrap's responsive 2.5rem. site.css takes
+       it up to 5rem on a large screen, and puts 5rem above a footing. */
+    --block-gap: min(calc(1.375rem + 1.5vw), var(--size-40));
+
+    /* ── Cards ────────────────────────────────────────────────────────
+       No card: no ground, border or shadow, the text in white, 8px in
+       from the sides and 24px above and below, the title at 20px. */
+    --block-informations-media-icon-size: var(--size-32);
+    --item-border-radius: var(--radius-none);
+    --page-border-radius: var(--radius-none);
+    --item-border-width: 0;
+    --item-color-background: transparent;
+    --item-color-text: var(--color-text);
+    --item-font-size: var(--size-16);
+    --item-gap: var(--size-8);
+    --item-media-icon-size: var(--size-32);
+    --item-padding-block-end: var(--size-24);
+    --item-padding-block-start: var(--size-24);
+    --item-padding-inline: var(--size-8);
+    --item-shadow: none;
+    --item-shadow-hover: none;
+    --item-title-font-size: var(--size-20);
+    --item-title-line-height: var(--line-height-tight);
+
+    /* ── Quotes ───────────────────────────────────────────────────────
+       $blockquote-font-size 2.4rem, responsive as Bootstrap sized it, in
+       the light body face, upright, 1.2rem above the author. */
+    --block-quote-gap: var(--size-20);
+    --quote-font-family: var(--font-family-text);
+    --quote-font-size: min(calc(1.365rem + 1.38vw), 2.4rem);
+    --quote-font-style: normal;
+    --quote-font-weight: var(--font-weight-light);
+
+    /* ── Icons ────────────────────────────────────────────────────────
+       Lucide's house, drawn as a mask in front of the first breadcrumb
+       link, like the other --icon-* of the design system. */
+    --icon-home: url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8%22/><path d=%22M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z%22/></svg>');
+
+    /* ── Menu button ──────────────────────────────────────────────────
+       A bare 30px icon, as Bootstrap's navbar toggler drew it. */
+    --btn-menu-color-background: transparent;
+    --btn-menu-color-background-hover: transparent;
+    --btn-menu-border-width: 0;
+    --btn-menu-color-border: transparent;
+    --btn-menu-icon-size: var(--size-30);
+    --btn-menu-padding-block: var(--size-4);
+    --btn-menu-padding-inline: var(--size-12);
   }
 }

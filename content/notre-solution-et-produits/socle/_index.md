@@ -33,19 +33,19 @@ blocks:
         icon: puzzle
       - title: Personnalisable
         text: Modifier quelques tokens suffit pour adapter l’interface à votre identité, sans toucher au code des composants.
-        icon: sliders
+        icon: sliders-horizontal
       - title: Accessible à tous
         text: Les choix d’accessibilité, comme les contrastes entre texte et fond, sont inscrits dans les tokens.
-        icon: universal-access-circle
+        icon: circle-person-arms-spread
       - title: Léger
         text: Du CSS natif, sans runtime, importé composant par composant.
-        icon: speedometer2
+        icon: gauge
       - title: Standard
         text: Des tokens au format DTCG, défini par le Design Tokens Community Group du W3C.
-        icon: patch-check
+        icon: badge-check
       - title: Open source
         text: Publié sur npm et GitHub sous licence MIT.
-        icon: github
+        icon: brand:github
 
   - type: datas
     column: 3

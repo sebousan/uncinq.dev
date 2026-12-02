@@ -9,9 +9,9 @@ hero:
   title: Développement de site e-commerce avec Shopify
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759139798/logo-shopify_f8iihq.svg
-  cta:
-    text: Découvrir
-    url: "#main"
+  ctas:
+    - text: Découvrir
+      url: "#main"
 blocks:
   - type: informations
     heading:
@@ -47,6 +47,32 @@ blocks:
     cta:
       text: Découvrir Socle
       url: /notre-solution-et-produits/socle/
+
+  - type: faq
+    heading:
+      surtitle: FAQ
+      title: Questions fréquentes sur Shopify
+    items:
+      - summary: Pourquoi choisir Shopify ?
+        text: >-
+          Shopify permet de créer une boutique en ligne et de vendre vos
+          produits et services, en ligne comme en magasin grâce à Shopify
+          POS, sans gérer de serveur.
+      - summary: Qui gère la sécurité et les mises à jour ?
+        text: >-
+          Shopify : la plateforme gère la sécurité des données et des
+          transactions, déploie automatiquement ses mises à jour et respecte
+          la norme PCI-DSS pour les paiements.
+      - summary: Développez-vous des thèmes sur mesure ?
+        text: >-
+          Oui. Nous concevons entièrement le thème de votre boutique,
+          conforme aux bonnes pratiques Shopify, à partir de notre base
+          construite sur [Socle](/notre-solution-et-produits/socle/), notre
+          fondation CSS open source.
+      - summary: Ma boutique peut-elle reprendre l’identité de mon site ?
+        text: >-
+          Oui. Grâce aux design tokens, votre thème Shopify partage les
+          couleurs, typographies et composants de vos autres sites.
 
   - type: cta
     background: true

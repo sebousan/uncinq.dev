@@ -12,9 +12,9 @@ hero:
   image:
     class: filter
     src: https://res.cloudinary.com/uncinq/image/upload/v1758131014/scribble_final_version-150_qzurie.svg
-  cta:
-    text: Découvrir
-    url: "#main"
+  ctas:
+    - text: Découvrir
+      url: "#main"
 blocks:
   - type: informations
     heading:
@@ -23,16 +23,16 @@ blocks:
     column: 4
     items:
       - title: Mises à jour
-        icon: clock-history
+        icon: rotate-ccw-clock
         text: Le framework, les modules et les dépendances sont mis à jour régulièrement.
       - title: Contrôle
-        icon: ui-checks
+        icon: list-checks
         text: Chaque mise à jour est vérifiée avant sa mise en ligne.
       - title: Sécurité
         icon: shield-check
         text: Les correctifs de sécurité sont appliqués sans attendre.
       - title: Support
-        icon: hand-thumbs-up
+        icon: thumbs-up
         text: Pour une question, un problème ou une évolution, nous vous accompagnons.
 
   - type: editorial
@@ -53,6 +53,33 @@ blocks:
     cta:
       text: Voir les forfaits
       url: /notre-solution-et-produits/hugolify/forfaits/
+
+  - type: faq
+    heading:
+      surtitle: FAQ
+      title: Questions fréquentes sur la maintenance de site Web
+    items:
+      - summary: Que comprend la maintenance de mon site ?
+        text: >-
+          Les mises à jour du framework, des modules et des dépendances,
+          chacune vérifiée avant sa mise en ligne, les correctifs de
+          sécurité appliqués sans attendre, et notre support pour vos
+          questions, problèmes et évolutions.
+      - summary: Combien coûte la maintenance ?
+        text: >-
+          Hébergement, maintenance et support technique sont compris dans
+          nos [forfaits
+          Hugolify](/notre-solution-et-produits/hugolify/forfaits/), à
+          partir de 39 € HT par mois.
+      - summary: Que se passe-t-il si une modification pose problème ?
+        text: >-
+          Chaque modification du site est historisée : nous pouvons revenir
+          à une version précédente à tout moment.
+      - summary: Maintenez-vous les sites qui ne sont pas sur Hugolify ?
+        text: >-
+          Notre offre de maintenance porte sur les sites Hugolify. Pour un
+          autre site, nous pouvons étudier sa [migration vers
+          Hugolify](/nos-expertises/migration-site-web-wordpress-vers-hugo/).
 
   - type: cta
     background: true

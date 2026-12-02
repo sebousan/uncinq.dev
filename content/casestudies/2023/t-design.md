@@ -81,17 +81,17 @@ blocks:
     heading:
       title: Pourquoi améliorer ces critères ?
     items:
-      - icon: people
+      - icon: users
         title: Pour vos utilisateurs
         text: "Un site plus léger, c'est une meilleure expérience : les pages se
           chargent rapidement, même sur mobile et même si le réseau n'est pas
           très bon."
-      - icon: graph-up-arrow
+      - icon: trending-up
         title: Pour votre activité
         text: Un site web plus rapide, c'est une meilleure performance business. Cela a
           aussi de nombreux autres impacts positifs.
       - title: Pour votre empreinte carbone
-        icon: globe-europe-africa
+        icon: earth
         text: En ayant un site web non énergivore vous réduirez considérablement votre
           impact environnemental
   

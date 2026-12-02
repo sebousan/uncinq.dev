@@ -18,9 +18,9 @@ hero:
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1758116863/323.Real-Estate-Agent_k1joqv.svg
     class: filter
-  cta:
-    text: Découvrir
-    url: "#main"
+  ctas:
+    - text: Découvrir
+      url: "#main"
 blocks:
   - type: figure
     grid: medium

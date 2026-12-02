@@ -16,9 +16,9 @@ hero:
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1758116916/416.Data-Analyst_rriqqc.svg
     class: filter
-  cta:
-    text: Découvrir
-    url: "#main"
+  ctas:
+    - text: Découvrir
+      url: "#main"
 blocks:
   - type: figure
     grid: medium
