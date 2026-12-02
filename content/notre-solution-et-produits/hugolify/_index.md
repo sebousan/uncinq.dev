@@ -30,16 +30,16 @@ blocks:
     items:
       - title: Performant
         text: Un site Web ultra rapide pour un accès même avec une connexion faible.
-        icon: speedometer2
+        icon: gauge
       - title: Sécurisé
         text: Pas de base de données, de plugins, de spam, de virus…
         icon: shield-check
       - title: Accessible à tous
         text: Rendez votre site Web accessible aux personnes handicapées.
-        icon: universal-access-circle
+        icon: circle-person-arms-spread
       - title: Eco-conçu
         text: Un site Web conçu pour générer qu’une faible émition de carbone.
-        icon: tree
+        icon: tree-deciduous
       - title: Responsive
         text: Smartphone, tablet, ordinateur portable ou de bureau…
         icon: phone
@@ -48,10 +48,10 @@ blocks:
         icon: heart
       - title: SEO friendly
         text: Un code respectueux des standards et de la sémantique pour un réferencement naturel optimisé.
-        icon: search-heart
+        icon: search-check
       - title: Pérenne
         text: Un site Web fait pour durer, intemporel.
-        icon: clock-history
+        icon: rotate-ccw-clock
 
   - type: embed
     background: true

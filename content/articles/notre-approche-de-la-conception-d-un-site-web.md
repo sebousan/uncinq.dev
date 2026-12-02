@@ -26,16 +26,16 @@ blocks:
       text: Pour garantir le succès d’un site Web.
     items:
       - title: Convivialité
-        icon: person-hearts
+        icon: heart-handshake
         text: Le site doit être intuitif et facile à utiliser, avec une navigation claire et des éléments interactifs bien conçus.
       - title: Vitesse de chargement
-        icon: speedometer
+        icon: gauge
         text: Les pages doivent se charger rapidement pour éviter la frustration des utilisateurs. Un temps de chargement lent peut augmenter le taux de rebond.
       - title: Accessibilité
-        icon: universal-access-circle
+        icon: circle-person-arms-spread
         text: Le site doit être accessible à tous, y compris aux personnes handicapées, en offrant une compatibilité avec les lecteurs d’écran, des fonctionnalités de zoom…
       - title: Contenu pertinent
-        icon: body-text
+        icon: text-align-start
         text: Fournir du contenu de qualité et pertinent pour les utilisateurs, en tenant compte de leurs besoins et de leurs attentes.
   
   - type: editorial
@@ -126,16 +126,16 @@ blocks:
       text: Essentiels pour assurer le bon fonctionnement et la durabilité de votre site Web.
     items:
       - title: Éco-conception
-        icon: tree
+        icon: tree-deciduous
         text: Créez un Web respectueux de l’environnement
       - title: Sécurité
         icon: shield-check
         text: Garantir la mise en ligne d’une application et corriger les vulnérabilités de sécurité
       - title: Maintenabilité
-        icon: clock-history
+        icon: rotate-ccw-clock
         text: Toutes les productions numériques doivent être maintenu dans le temps.
       - title: Infrastructure
-        icon: ui-checks
+        icon: list-checks
         text: Déterminant pour la bonne faisabilité des trois points précédents.
   
   - type: editorial

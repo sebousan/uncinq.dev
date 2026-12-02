@@ -73,13 +73,13 @@ blocks:
     column: 4
     items:
       - title: Meilleure expérience utilisateur
-        icon: person-hearts
+        icon: heart-handshake
       - title: Classement Google élevé
-        icon: search-heart
+        icon: search-check
       - title: Améliorer le taux de conversion
-        icon: graph-up-arrow
+        icon: trending-up
       - title: Réduire le taux de rebond
-        icon: graph-down-arrow
+        icon: trending-down
   - type: quote
     quote: « Google utilise les Core Web Vitals comme facteurs de classement dans son algorithme de recherche. »
     author:

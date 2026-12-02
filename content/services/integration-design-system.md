@@ -12,9 +12,9 @@ hero:
   image:
     class: filter
     src: https://res.cloudinary.com/uncinq/image/upload/v1758179802/scribble_final_version-52_yatfxe.svg
-  cta:
-    text: Découvrir
-    url: "#main"
+  ctas:
+    - text: Découvrir
+      url: "#main"
 blocks:
   - type: informations
     heading:
@@ -23,13 +23,13 @@ blocks:
     column: 4
     items:
       - title: Cohérence
-        icon: ui-checks
+        icon: list-checks
         text: Header, footer et composants identiques sur l’ensemble de vos sites.
       - title: Rapidité
         icon: hourglass
         text: Moins de code à écrire et à maintenir, de nouveaux sites livrés plus vite.
       - title: Légèreté
-        icon: speedometer2
+        icon: gauge
         text: Des feuilles de style factorisées, donc des assets plus légers.
       - title: Fiabilité
         icon: shield-check
@@ -43,13 +43,13 @@ blocks:
     column: 4
     items:
       - title: Design tokens
-        icon: sliders
+        icon: sliders-horizontal
         text: Couleurs, typographies, espacements… extraits de vos maquettes et décrits au format standard DTCG.
       - title: Composants
         icon: puzzle
         text: Boutons, cartes, navigation… développés une seule fois en CSS natif, puis réutilisés partout.
       - title: Accessibilité
-        icon: universal-access-circle
+        icon: circle-person-arms-spread
         text: Les contrastes sont vérifiés dès la définition des tokens.
       - title: Multiplateforme
         icon: globe
@@ -77,6 +77,32 @@ blocks:
     items:
       - 2024/senso
       - 2025/groupe-neys
+
+  - type: faq
+    heading:
+      surtitle: FAQ
+      title: Questions fréquentes sur l’intégration de design system
+    items:
+      - summary: Qu’est-ce qu’un design system ?
+        text: >-
+          Un ensemble de règles et de composants partagés : couleurs,
+          typographies, espacements, boutons, cartes… Traduit dans le code,
+          il garantit que tous vos sites appliquent la même identité.
+      - summary: Qu’est-ce qu’un design token ?
+        text: >-
+          Une valeur de design nommée, comme une couleur ou un espacement,
+          extraite de vos maquettes et décrite au format standard DTCG. Les
+          mêmes tokens alimentent ensuite tous vos sites.
+      - summary: Partez-vous de nos maquettes ?
+        text: >-
+          Oui. Nous traduisons vos maquettes en design tokens et en
+          composants réutilisables, et nous vérifions les contrastes dès la
+          définition des tokens.
+      - summary: Sur quelles technologies votre design system fonctionne-t-il ?
+        text: >-
+          Sur vos sites Hugo, Shopify, PrestaShop, Symfony ou WordPress : il
+          repose sur [Socle](/notre-solution-et-produits/socle/), notre
+          fondation CSS open source, indépendante du framework.
 
   - type: cta
     background: true
