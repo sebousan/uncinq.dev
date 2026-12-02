@@ -10,6 +10,7 @@ hero:
   surtitle: Nos expertises
   title: Intégration de site Web bas carbone
   image:
+    class: filter
     src: https://res.cloudinary.com/uncinq/image/upload/v1758120275/scribble_final_version-122_qffbl0.svg
   ctas:
     - text: Découvrir

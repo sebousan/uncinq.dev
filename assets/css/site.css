@@ -852,9 +852,10 @@
   }
 
   /* ── Hero with a picture ────────────────────────────────────────────
-     On a 12-column grid from a tablet, with no padding: the picture sets
-     the height (400px at least). Half and half up to 1200px, then the text
-     on six columns and the picture on four, one column in. */
+     On a 12-column grid from a tablet: the picture sets the height (400px
+     at least), 40px clear of the hero's top and bottom edges so a square
+     logo never touches them. Half and half up to 1200px, then the text on
+     six columns and the picture on four, one column in. */
   .hero-with-image .hero-media picture {
     display: block;
   }
@@ -870,7 +871,7 @@
       column-gap: var(--gap);
       display: grid;
       grid-template-columns: repeat(12, 1fr);
-      padding-block: 0;
+      padding-block: var(--size-60);
     }
 
     .hero-with-image .hero-content {
