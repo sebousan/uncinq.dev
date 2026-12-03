@@ -321,8 +321,6 @@
         --media-color-background: var(--color-background);
       }
 
-      position: relative;
-
       picture {
         height: 70%;
         inset: 15% auto auto 15%;
