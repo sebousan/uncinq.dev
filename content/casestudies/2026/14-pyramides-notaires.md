@@ -108,6 +108,13 @@ blocks:
         suffix: "%"
         limit: 100
 
+  - type: quote
+    background: treue
+    quote: « Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. »
+    author:
+      title: Eugénie Destandau
+      text: Chargée de communication, 14 Pyramides
+
   # BBC: web.dev, "Why does speed matter?", checked on 2026-11-19, as in jeantet.md
   - type: informations
     column: 3
