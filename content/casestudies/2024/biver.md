@@ -7,6 +7,8 @@ title: Biver
 slug: biver-site-performant-hugolify
 description: Mise en place d’un site performant avec Hugolify.
 seo:
+  title: "Biver : un site horloger performant avec Hugo et Hugolify"
+  description: "Pour la maison horlogère suisse Biver, un site vitrine développé avec Hugolify sur un design de Bonhomme : 100/100 sur PageSpeed, 26 Ko de CSS et 24 Ko de JS."
   image: https://res.cloudinary.com/uncinq/image/upload/v1759149715/biver-share.png
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1759149715/biver-logo.svg
@@ -232,7 +234,7 @@ blocks:
         value: 100
         suffix: "%"
         limit: 100
-      - title: Référencement (SE0)
+      - title: Référencement (SEO)
         value: 100
         limit: 100
         suffix: "%"

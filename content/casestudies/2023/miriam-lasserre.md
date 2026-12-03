@@ -6,6 +6,8 @@ slug: miriam-lasserre-migration-wordpress-hugo
 title: Miriam Lasserre
 description: Migration d’un site WordPress vers Hugolify.
 seo:
+  title: "Miriam Lasserre : migration WordPress vers Hugolify"
+  description: "Styliste à Paris, Miriam Lasserre a migré son site WordPress vers Hugolify, sur Hugo, sans changer de design : 2 fois plus rapide, 2 fois moins énergivore."
   image: https://res.cloudinary.com/uncinq/image/upload/v1759153329/miriamlasserre-share_mpidru.png
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1759153328/miriamlasserre-logo_m66blj.svg
@@ -69,7 +71,7 @@ blocks:
         value: 83
         suffix: "%"
         limit: 100
-      - title: Référencement (SE0)
+      - title: Référencement (SEO)
         value: 92
         suffix: "%"
         limit: 100
@@ -134,7 +136,7 @@ blocks:
         value: 100
         suffix: "%"
         limit: 100
-      - title: Référencement (SE0)
+      - title: Référencement (SEO)
         value: 100
         suffix: "%"
         limit: 100

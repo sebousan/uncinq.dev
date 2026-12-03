@@ -3,14 +3,17 @@ isIndex: false
 draft: false
 date: 2023-01-02T19:34:08.410Z
 title: Tdesign
-slug: tdeisgn-architecture-migration-php-hugo
+slug: tdesign-architecture-migration-php-hugo
 description: Migration d’un site PHP vers Architectify.
+seo:
+  title: "Tdesign : migration PHP vers Hugo avec Architectify"
+  description: "Le cabinet d’architecture Tdesign a migré son site PHP et MySQL vers Architectify, sur Hugo : un site statique, sans base de données, noté 98/100 sur PageSpeed."
 casestudies_services: architectify
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1759318513/logo-tdesign-white_va5ao4.svg
 hero:
   surtitle: Étude de cas
-  title: Tdesign, Migration d’un site PHP vers Architectify
+  title: Tdesign, migration d’un site PHP vers Architectify
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759318513/logo-tdesign-white_va5ao4.svg
 blocks:
@@ -70,7 +73,7 @@ blocks:
         value: 83
         suffix: "%"
         limit: 100
-      - title: Référencement (SE0)
+      - title: Référencement (SEO)
         value: 79
         suffix: "%"
         limit: 100
@@ -155,7 +158,7 @@ blocks:
         value: 100
         suffix: "%"
         limit: 100
-      - title: Référencement (SE0)
+      - title: Référencement (SEO)
         value: 100
         limit: 100
         suffix: "%"

@@ -6,6 +6,8 @@ title: Senso
 slug: senso-site-web-performant-symfony
 description: Mise en place d’un site Web performant avec Symfony.
 seo:
+  title: "Senso : 4 sites Web performants sur une application Symfony"
+  description: "Pour Senso, famille d’agences de talents, Un Cinq et 23Prod ont conçu 4 sites sur une seule application Symfony et un design system : 100/100 sur PageSpeed."
   image: https://res.cloudinary.com/uncinq/image/upload/v1759148237/senso-share_zexz18.png
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1759147854/senso-logo_it60lm.svg
@@ -189,7 +191,7 @@ blocks:
         value: 100
         suffix: "%"
         limit: 100
-      - title: Référencement (SE0)
+      - title: Référencement (SEO)
         value: 100
         limit: 100
         suffix: "%"

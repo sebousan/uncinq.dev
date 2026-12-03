@@ -6,6 +6,8 @@ slug: bluemax-media-migration-wordpress-hugolify
 title: BlueMax Media
 description: Migration d’un site WordPress vers Hugolify pour une société de production vidéo.
 seo:
+  title: "BlueMax Media : migration WordPress vers Hugo avec Hugolify"
+  description: "La société de production vidéo BlueMax Media a migré son site WordPress vers Hugolify : plus de 30 fois plus léger, 3 fois plus rapide, 100/100 sur PageSpeed."
   image: https://res.cloudinary.com/uncinq/image/upload/v1792414268/logo-bluemaxmedia_nnayzs.svg
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1792414268/logo-bluemaxmedia_nnayzs.svg
@@ -85,7 +87,7 @@ blocks:
         value: 73
         suffix: "%"
         limit: 100
-      - title: Référencement (SE0)
+      - title: Référencement (SEO)
         value: 100
         suffix: "%"
         limit: 100
@@ -171,7 +173,7 @@ blocks:
         value: 100
         suffix: "%"
         limit: 100
-      - title: Référencement (SE0)
+      - title: Référencement (SEO)
         value: 100
         suffix: "%"
         limit: 100

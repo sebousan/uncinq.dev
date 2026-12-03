@@ -32,7 +32,7 @@ blocks:
         value: 100
         suffix: "%"
         limit: 100
-      - title: Référencement (SE0)
+      - title: Référencement (SEO)
         value: 74
         suffix: "%"
         limit: 100

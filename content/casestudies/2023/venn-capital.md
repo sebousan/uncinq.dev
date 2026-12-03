@@ -6,6 +6,8 @@ slug: venn-capital-migration-wordpress-hugo
 title: Venn Capital
 description: Migration d’un site WordPress vers Hugolify.
 seo:
+  title: "Venn Capital : migration WordPress vers Hugo avec Hugolify"
+  description: "La société de gestion Venn Capital a migré son site WordPress vers Hugolify : un site 11 fois plus léger, 3 fois plus rapide, 100/100 sur PageSpeed."
   image: https://res.cloudinary.com/uncinq/image/upload/v1759153177/venn-capital-share_a9ssvj.png
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1759153177/venn-capital-logo_zm6o67.svg
@@ -87,7 +89,7 @@ blocks:
         value: 100
         suffix: "%"
         limit: 100
-      - title: Référencement (SE0)
+      - title: Référencement (SEO)
         value: 92
         suffix: "%"
         limit: 100
@@ -161,7 +163,7 @@ blocks:
         value: 100
         suffix: "%"
         limit: 100
-      - title: Référencement (SE0)
+      - title: Référencement (SEO)
         value: 100
         limit: 100
         suffix: "%"

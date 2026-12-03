@@ -6,6 +6,8 @@ slug: le-52-cabinet-davocats-migration-wordpress-hugo
 title: Le 52, cabinet d’avocats
 description: Migration d’un site WordPress vers Lawyerify.
 seo:
+  title: "Le 52 : migration WordPress vers Hugo avec Lawyerify"
+  description: "Le cabinet pénaliste parisien a migré son site WordPress vers Lawyerify : près de 4 fois plus léger, près de 2 fois plus rapide, 100/100 sur PageSpeed."
   image: https://res.cloudinary.com/uncinq/image/upload/v1759149333/le52-share.png
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1759149332/le52-logo.svg
@@ -100,7 +102,7 @@ blocks:
         value: 100
         suffix: "%"
         limit: 100
-      - title: Référencement (SE0)
+      - title: Référencement (SEO)
         value: 100
         suffix: "%"
         limit: 100
@@ -163,7 +165,7 @@ blocks:
         value: 100
         suffix: "%"
         limit: 100
-      - title: Référencement (SE0)
+      - title: Référencement (SEO)
         value: 100
         limit: 100
         suffix: "%"
