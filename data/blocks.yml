@@ -1,0 +1,32 @@
+chart:
+  ui:
+    align: center
+    offset: center
+datas:
+  ui:
+    align: center
+    column: 4
+faq:
+  ui:
+    grid: medium
+    offset: center
+figure:
+  ui:
+    align: center
+    grid: medium
+    offset: center
+informations:
+  ui:
+    align: center
+    column: 4
+quote:
+  ui:
+    align: center
+selected-services:
+  ui:
+    align: center
+video:
+  ui:
+    align: center
+    grid: medium
+    offset: center
