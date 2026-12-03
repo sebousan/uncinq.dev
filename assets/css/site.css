@@ -477,18 +477,6 @@
     }
   }
 
-  /* Quotes: centred, eight columns wide from a tablet */
-  .block-quote {
-    --block-quote-align: center;
-
-    .quote {
-      @media (--tablet) {
-        margin-inline: auto;
-        max-width: calc((100% - 11 * var(--gap)) * 8 / 12 + 7 * var(--gap));
-      }
-    }
-  }
-
   /* A figure's caption reads from the start, 8px under the picture */
   .block-figure figcaption {
     margin-block-start: var(--size-8);

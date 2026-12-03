@@ -22,7 +22,7 @@ informations:
 quote:
   ui:
     align: center
-    grid: large
+    grid: medium
     offset: center
 selected-services:
   ui:
