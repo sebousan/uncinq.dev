@@ -154,18 +154,6 @@ blocks:
         text: >-
           Sans PHP, base de données ni extensions à mettre à jour, la surface d’attaque se réduit fortement : les failles de Wordpress ne le concernent plus.
 
-  # TODO: Agnès Beauchamps's real quote, the lorem ipsum is a placeholder; the page is draft: false.
-  # Role written "Direction de la communication": change it to the exact title she uses.
-  # No background: "Un site à l’image du cabinet" below has one.
-  - type: quote
-    background: false
-    quote: « Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. »
-    author:
-      title: Agnès Beauchamps
-      text: Direction de la communication, Jeantet
-      image:
-        src: https://res.cloudinary.com/uncinq/image/upload/v1795098597/agnes-beauchamps_zsrgly.jpg
-
   # Counts from the jeantet repo on 2026-11-16. Checked at go-live, 2026-11-18, repo and live sitemap:
   # - 16 expertises: right
   # - 135 persons published in fr and in en, this block says 134
@@ -324,6 +312,35 @@ blocks:
         suffix: "%"
         limit: 100
         text: 100 sur 100 dans Google PageSpeed, contre 63.
+
+  # SEO and GEO work with MethodeWeb (the user, 2026-12-03). Checked in the jeantet repo and on the
+  # live site on 2026-12-03:
+  # - nav: <nav> with an aria-label for the main menu, breadcrumb, pagination and footer (ce630473);
+  #   without JavaScript, level 2 of the main menu opens on hover and keyboard focus (90920b0d)
+  # - headings: semantic h1/h2/h3 across layouts, decorative titles turned into paragraphs (86396ba2,
+  #   3dd1cc57, adf8130f). Not "un seul h1": /actualites/categories/ and its terms, indexed, still
+  #   have two (the hero's and the filter's), as have the noindex taxonomies
+  # - noindex: cascade in hugo.yaml for authors, persons_awards/expertises/sectors/statutes,
+  #   posts_areas/expertises/sectors, also out of sitemap.xml (516048c6); X-Robots-Tag on
+  #   /design-system/ (e81d0b5b); offices not rendered at all. Post categories stay indexed.
+  # - schema.org JSON-LD: LegalService (2 addresses, foundingDate 1924, award, sameAs Chambers and
+  #   Legal 500, knowsAbout 15 expertises), ProfilePage + Person per lawyer (jobTitle, knowsAbout,
+  #   alumniOf, hasCredential, workLocation), Service per expertise, BlogPosting per post,
+  #   BreadcrumbList, CollectionPage + ItemList, VideoObject (3e406a89, baec5d1b)
+  # - no llms.txt: data/llms.yml is empty and /llms.txt answers 404, so the text does not mention it
+  # No cards: a quote block with a heading, the DG's quote under the text (the user, 2026-12-03)
+  - type: quote
+    background: true
+    heading:
+      title: Un référencement pensé avec MethodeWeb
+      text: >-
+        L’ancien site affichait déjà 100 en référencement dans Lighthouse, mais ce score ne vérifie que quelques bases techniques. Avec l’agence {{<  blank_link text=`MethodeWeb` link=`https://www.methodeweb.com/` >}}, le travail est allé bien plus loin, pour les moteurs de recherche (SEO) comme pour les IA génératives (GEO).
+
+    quote: >-
+      « Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. »
+    author:
+      title: Diana Stagel
+      text: MéthodeWeb
 
   - type: informations
     column: 6
