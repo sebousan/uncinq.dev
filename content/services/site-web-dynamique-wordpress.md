@@ -1,12 +1,12 @@
 ---
-title: Développement de site Web dynamique avec Wordpress
+title: Développement de site Web dynamique avec WordPress
 weight: 4
 description: Nous concevons entièrement le thème de votre site Web.
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1759139800/logo-wordpress_ysry5z.svg
 hero:
   surtitle: Nos expertises
-  title: Développement de site Web dynamique avec Wordpress
+  title: Développement de site Web dynamique avec WordPress
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759139800/logo-wordpress_ysry5z.svg
   ctas:
@@ -37,10 +37,10 @@ blocks:
     background: true
     direction: rtl
     title: Développement du thème sur mesure
-    text: Nous concevons entièrement le thème de votre site Web. Il sera compatible avec toutes extentions et conforme aux bonnes pratiques Wordpress. Notre thème sur mesure est optimisé pour une vitesse de chargement rapide et une expérience fluide.
+    text: Nous concevons entièrement le thème de votre site Web. Il sera compatible avec toutes extentions et conforme aux bonnes pratiques WordPress. Notre thème sur mesure est optimisé pour une vitesse de chargement rapide et une expérience fluide.
     image:
       src: https://res.cloudinary.com/uncinq/image/upload/v1759161097/screen-wordpress-themes_rpyoju.png
-      alt: Écran du choix de thème dans Wordpress
+      alt: Écran du choix de thème dans WordPress
 
   - type: editorial
     title: Les mêmes design tokens sur tous vos sites

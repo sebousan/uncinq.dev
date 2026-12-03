@@ -4,14 +4,14 @@ draft: false
 date: 2026-04-18T10:00:00.000Z
 slug: bluemax-media-migration-wordpress-hugolify
 title: BlueMax Media
-description: Migration d’un site Wordpress vers Hugolify pour une société de production vidéo.
+description: Migration d’un site WordPress vers Hugolify pour une société de production vidéo.
 seo:
   image: https://res.cloudinary.com/uncinq/image/upload/v1792414268/logo-bluemaxmedia_nnayzs.svg
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1792414268/logo-bluemaxmedia_nnayzs.svg
 hero:
   surtitle: Étude de cas
-  title: BlueMax Media, migration d’un site Wordpress vers Hugolify
+  title: BlueMax Media, migration d’un site WordPress vers Hugolify
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1792414268/logo-bluemaxmedia_nnayzs.svg
 casestudies_services: hugolify
@@ -31,10 +31,10 @@ blocks:
     heading:
       title: État des lieux
       text:
-        La précédente version du site a été créée grâce au système de gestion de contenu Wordpress.
+        La précédente version du site a été créée grâce au système de gestion de contenu WordPress.
 
 
-        Ce logiciel écrit en PHP repose sur une base de données MySQL. Cela implique un hébergement compatible et une maintenance régulière du système, de Wordpress, du thème et de ses plugins.
+        Ce logiciel écrit en PHP repose sur une base de données MySQL. Cela implique un hébergement compatible et une maintenance régulière du système, de WordPress, du thème et de ses plugins.
     column: 4
     items:
       - title: Sécurité
@@ -48,7 +48,7 @@ blocks:
       - title: Chronophage
         icon: hourglass
         text:
-          Maintenance du système, de Wordpress, du thème et de ses
+          Maintenance du système, de WordPress, du thème et de ses
           plugins.
       - title: Espace admin
         icon: kanban
@@ -147,7 +147,7 @@ blocks:
         text: Une page par athlète, de Candide Thovex à Tessa Worley.
       - title: Contenu migré
         icon: files
-        text: Les projets de l’ancien site ont été exportés de Wordpress puis convertis en Markdown.
+        text: Les projets de l’ancien site ont été exportés de WordPress puis convertis en Markdown.
 
   # PageSpeed Insights (Lighthouse 13.5.0), 2026-10-19, report ajtv7pvek1
   # The report expires on pagespeed.web.dev, hence no link
@@ -185,7 +185,7 @@ blocks:
     heading:
       title: Plus de trente fois plus léger
       text: Octets transférés (en Ko) au chargement de la page d’accueil.
-    # PageSpeed Insights, KiB: Wordpress 2026-02-09 (Lighthouse 13.0.1), Hugolify 2026-10-19 (Lighthouse 13.5.0)
+    # PageSpeed Insights, KiB: WordPress 2026-02-09 (Lighthouse 13.0.1), Hugolify 2026-10-19 (Lighthouse 13.5.0)
     # Hugolify excludes the YouTube player, loaded on the first user interaction
     chart:
       type: bar
@@ -198,7 +198,7 @@ blocks:
               'Desktop'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [6808, 7604],
               backgroundColor: '#0675c4'
             }, {
@@ -212,7 +212,7 @@ blocks:
     heading:
       title: Plus rapide
       text: Vitesse de chargement en seconde (Speed index).
-    # PageSpeed Insights: Wordpress 2026-02-09 (Lighthouse 13.0.1), Hugolify 2026-10-19 (Lighthouse 13.5.0)
+    # PageSpeed Insights: WordPress 2026-02-09 (Lighthouse 13.0.1), Hugolify 2026-10-19 (Lighthouse 13.5.0)
     chart:
       type: bar
       data:
@@ -224,7 +224,7 @@ blocks:
               'Desktop'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [8.8, 3.1],
               backgroundColor: '#0675c4'
             }, {

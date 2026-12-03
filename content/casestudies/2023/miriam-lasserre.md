@@ -4,14 +4,14 @@ draft: false
 date: 2023-09-18T08:34:08.410Z
 slug: miriam-lasserre-migration-wordpress-hugo
 title: Miriam Lasserre
-description: Migration d’un site Wordpress vers Hugolify.
+description: Migration d’un site WordPress vers Hugolify.
 seo:
   image: https://res.cloudinary.com/uncinq/image/upload/v1759153329/miriamlasserre-share_mpidru.png
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1759153328/miriamlasserre-logo_m66blj.svg
 hero:
   surtitle: Étude de cas
-  title: Miriam Lasserre, migration d’un site Wordpress vers Hugolify
+  title: Miriam Lasserre, migration d’un site WordPress vers Hugolify
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759153328/miriamlasserre-logo_m66blj.svg
 casestudies_services: hugolify
@@ -28,7 +28,7 @@ blocks:
   - type: informations
     heading:
       title: État des lieux
-      text: La précédente version du site a été créée grâce au système de gestion de contenu Wordpress avec un thème acheté sur la marketplace. Ce logiciel écrit en PHP repose sur une base de données MySQL. Cela implique un hébergement sur serveur Apache et une maintenance quotidienne du système, de Wordpress, du thème et de ses plugins.
+      text: La précédente version du site a été créée grâce au système de gestion de contenu WordPress avec un thème acheté sur la marketplace. Ce logiciel écrit en PHP repose sur une base de données MySQL. Cela implique un hébergement sur serveur Apache et une maintenance quotidienne du système, de WordPress, du thème et de ses plugins.
     column: 4
     items:
       - title: Sécurité
@@ -42,7 +42,7 @@ blocks:
       - title: Chronophage
         icon: hourglass
         text:
-          Maintenance quotidienne du système, de Wordpress, du thème et de ses
+          Maintenance quotidienne du système, de WordPress, du thème et de ses
           plugins.
       - title: Espace admin
         icon: kanban
@@ -184,7 +184,7 @@ blocks:
               'Transférés au total'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [81, 23, 549],
               fill: true,
               backgroundColor: '#0675c4'
@@ -211,7 +211,7 @@ blocks:
               'Requêtes au total'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [8, 5, 24],
               backgroundColor: '#0675c4'
             }, {
@@ -236,7 +236,7 @@ blocks:
               'Kwh'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [15.38,40],
               backgroundColor: '#0675c4'
             }, {
@@ -261,7 +261,7 @@ blocks:
               'Desktop'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [4.30,1.00],
               backgroundColor: '#0675c4'
             }, {
@@ -283,7 +283,7 @@ blocks:
     background: true
     images:
       - src: https://res.cloudinary.com/uncinq/image/upload/v1759153329/miriamlasserre-screenshot-admin-wp_p5ztcg.png
-        legend: Admin Wordpress de l’ancien site
+        legend: Admin WordPress de l’ancien site
         half: true
       - src: https://res.cloudinary.com/uncinq/image/upload/v1759153328/miriamlasserre-screenshot-admin-hugolify_jrpukg.png
         legend: Admin Hugolify dédié à Miriam Lasserre
@@ -326,7 +326,7 @@ blocks:
         blank: true
   - type: quote
     background: true
-    quote: « Même avec un thème Wordpress dédié nous arrivons à avoir un site Web **deux fois plus rapide** et jusqu’à **deux fois moins énergivore**. »
+    quote: « Même avec un thème WordPress dédié nous arrivons à avoir un site Web **deux fois plus rapide** et jusqu’à **deux fois moins énergivore**. »
     author:
       title: Sébastien Moulène
       text: Un Cinq

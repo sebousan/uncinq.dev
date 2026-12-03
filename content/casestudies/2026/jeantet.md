@@ -2,16 +2,16 @@
 isIndex: false
 draft: true
 date: 2026-11-16T08:00:00.000Z
-slug: jeantet-migration-wordpress-lawyerify
+slug: jeantet-migration-wordpress-hugo-lawyerify
 title: Jeantet
-description: Migration d’un site Wordpress vers Lawyerify pour un cabinet d’avocats d’affaires indépendant.
+description: Migration d’un site WordPress vers Lawyerify pour un cabinet d’avocats d’affaires indépendant.
 seo:
   image: https://res.cloudinary.com/uncinq/image/upload/v1795095996/share-migration-wordpress-to-lawyerify_m3lztk.png
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1795006291/logo-jeantet_cysdxk.svg
 hero:
   surtitle: Étude de cas
-  title: Jeantet, migration d’un site Wordpress vers Lawyerify
+  title: Jeantet, migration d’un site WordPress vers Lawyerify
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1795006291/logo-jeantet_cysdxk.svg
 casestudies_services: lawyerify
@@ -40,10 +40,10 @@ blocks:
     heading:
       title: État des lieux
       text:
-        La précédente version du site a été créée grâce au système de gestion de contenu Wordpress, avec le thème Enfold et l’extension WPML pour les quatre langues.
+        La précédente version du site a été créée grâce au système de gestion de contenu WordPress, avec le thème Enfold et l’extension WPML pour les quatre langues.
 
 
-        Wordpress, écrit en PHP, repose sur une base de données MySQL, ce qui implique un hébergement compatible.
+        WordPress, écrit en PHP, repose sur une base de données MySQL, ce qui implique un hébergement compatible.
     # Old site facts from _audits/jeantet/wordpress-jeantet-fr-2026-11-18.md: at least 13 plugins seen
     # from outside, not counting the WPML modules; server response of /avocats/ 6.5 to 9 s in
     # Lighthouse (19 s with curl)
@@ -57,7 +57,7 @@ blocks:
       - title: Chronophage
         icon: hourglass
         text: >-
-          Wordpress, le thème Enfold, WPML et ses modules, plus les extensions : tout est à mettre à jour.
+          WordPress, le thème Enfold, WPML et ses modules, plus les extensions : tout est à mettre à jour.
       - title: Espace admin
         icon: kanban
         text: Non personnalisé et parasité par de nombreuses options inutiles.
@@ -149,7 +149,7 @@ blocks:
       - icon: shield-check
         title: Pour sa sécurité
         text: >-
-          Sans PHP, base de données ni extensions à mettre à jour, la surface d’attaque se réduit fortement : les failles de Wordpress ne le concernent plus.
+          Sans PHP, base de données ni extensions à mettre à jour, la surface d’attaque se réduit fortement : les failles de WordPress ne le concernent plus.
 
   # TODO: Agnès Beauchamps's real quote, the lorem ipsum is a placeholder; the page is draft: false.
   # Role written "Direction de la communication": change it to the exact title she uses.
@@ -187,7 +187,7 @@ blocks:
         text: Le site est disponible en français, en anglais (en allemand et en chinois bientôt).
       - title: Contenu migré
         icon: files
-        text: Plus de 750 actualités de l’ancien site ont été exportées de Wordpress puis converties en Markdown.
+        text: Plus de 750 actualités de l’ancien site ont été exportées de WordPress puis converties en Markdown.
 
   # As in 14-pyramides-notaires.md. Figma screenshot, 1355 x 863 px: frames Homepage v1, A propos,
   # Expertises, Secteurs and Actualités, each in desktop and mobile. Title changed from 14P's
@@ -225,7 +225,7 @@ blocks:
     heading:
       title: Un espace d’administration sur mesure
       text: >-
-        Fini l’admin Wordpress compliqué et parasité par des fonctionnalités inutiles au cabinet. Place à un admin dédié et simplifié pour Jeantet, où chaque type de contenu a sa collection, des actualités aux distinctions.
+        Fini l’admin WordPress compliqué et parasité par des fonctionnalités inutiles au cabinet. Place à un admin dédié et simplifié pour Jeantet, où chaque type de contenu a sa collection, des actualités aux distinctions.
     grid: medium
     offset: center
     figure:
@@ -270,7 +270,7 @@ blocks:
   # PageSpeed Insights kept failing on the old site, and so did a first local run (NO_FCP: no
   # paint within Lighthouse's 30 s limit). Both sites measured the same way on 2026-11-18, locally
   # with Lighthouse 13.6.0, the PageSpeed version, maxWaitForFcp raised to 90 s: median of 3 runs
-  # per form factor. Wordpress in the afternoon, Lawyerify on www.jeantet.fr at 22:52, after go-live.
+  # per form factor. WordPress in the afternoon, Lawyerify on www.jeantet.fr at 22:52, after go-live.
   # Reports in _audits/jeantet/lighthouse, the new site's in lawyerify-live.
   # Gains below, home page, mobile medians:
   # - total 5318.5 -> 1218.1 KiB: -77 %, 4.4 times lighter (5.2 -> 1.2 MiB)
@@ -279,11 +279,11 @@ blocks:
   # - performance score, the two PageSpeed mobile reports above: 63 -> 100, +59 % (+37 points)
   #   (3qnbqz2sij of 2026-11-16 -> muj2nr2fo4 of 2026-11-19; it was 99, +57 %, on go-live evening)
   # Left out since the two charts that followed were removed: CSS 131 -> 51.6 KiB (-61 %), desktop
-  # Speed Index 4.4 -> 0.8 s. Speed Index runs: Wordpress mobile 8.9, 9.8, 16.2 s, desktop 4.4, 4.1,
+  # Speed Index 4.4 -> 0.8 s. Speed Index runs: WordPress mobile 8.9, 9.8, 16.2 s, desktop 4.4, 4.1,
   # 10.0 s (PageSpeed mobile on 2026-11-16, report 3qnbqz2sij: 31.5 s); Lawyerify mobile 2.4, 2.4,
   # 2.1 s, desktop 0.8, 0.9, 0.8 s (PageSpeed on 2026-11-18, report 5vtive4ipp: 2.9 s on mobile,
   # 0.8 s on desktop).
-  # Wordpress: about 3990 KiB of its total come from Cloudflare Turnstile, the anti-spam of the two
+  # WordPress: about 3990 KiB of its total come from Cloudflare Turnstile, the anti-spam of the two
   # Contact Form 7 forms of the home page, also with a regular, non-headless Chrome.
   # Lawyerify: the hero video, jeantet_home_hero.webm (Cloudinary, q_auto, 576 px wide on mobile),
   # weighs 795 KiB of its total. Its JS counts Matomo (44 KiB) and the Pagefind search UI (28 KiB).

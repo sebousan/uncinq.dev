@@ -139,7 +139,7 @@ blocks:
     heading:
       surtitle: analyse
       title: Dernières études de cas sur cette solution.
-      text: Pour mesurer concrètement l’intérêt de Hugolify par rapport à d’autres solutions comme Wordpress, Drupal, Wix…
+      text: Pour mesurer concrètement l’intérêt de Hugolify par rapport à d’autres solutions comme WordPress, Drupal, Wix…
     items:
       - 2024/biver
       - 2023/miriam-lasserre

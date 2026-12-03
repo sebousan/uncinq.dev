@@ -2,17 +2,19 @@
 isIndex: false
 draft: false
 date: 2026-10-17T10:00:00.000Z
-slug: 14-pyramides-notaires-migration-wordpress-lawyerify
+slug: 14-pyramides-notaires-migration-wordpress-hugo-lawyerify
 title: 14 Pyramides Notaires
-description: Migration d’un site Wordpress vers Lawyerify pour un office notarial parisien.
+description: Migration d’un site WordPress vers Lawyerify pour un office notarial parisien.
 seo:
+  title: "14 Pyramides : migration WordPress vers Hugo avec Lawyerify"
+  description: "L’office notarial parisien a migré son site WordPress vers Lawyerify : un site bilingue près de 8 fois plus léger, 3 fois plus rapide, 100/100 sur PageSpeed."
   image: https://res.cloudinary.com/uncinq/image/upload/v1795095996/share-migration-wordpress-to-lawyerify_m3lztk.png
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1792251897/14pyramides-logo_opv94d.svg
 hero:
   surtitle: Étude de cas
-  title: 14 Pyramides Notaires, migration d’un site Wordpress vers Lawyerify
-  image:
+  title: 14 Pyramides Notaires, migration d’un site WordPress vers Lawyerify
+  image: 
     src: https://res.cloudinary.com/uncinq/image/upload/v1792251897/14pyramides-logo_opv94d.svg
 casestudies_services: lawyerify
 blocks:
@@ -47,10 +49,10 @@ blocks:
     heading:
       title: État des lieux
       text: >-
-        La précédente version du site a été créée grâce au système de gestion de contenu Wordpress, avec un thème sur mesure.
+        La précédente version du site a été créée grâce au système de gestion de contenu WordPress, avec un thème sur mesure.
 
 
-        Wordpress, écrit en PHP, repose sur une base de données MySQL, ce qui implique un hébergement compatible.
+        WordPress, écrit en PHP, repose sur une base de données MySQL, ce qui implique un hébergement compatible.
     items:
       - title: Sécurité
         icon: shield-off
@@ -61,7 +63,7 @@ blocks:
       - title: Chronophage
         icon: hourglass
         text: >-
-          Wordpress, son thème sur mesure et ses extensions : tout est à mettre à jour.
+          WordPress, son thème sur mesure et ses extensions : tout est à mettre à jour.
       - title: Espace admin
         icon: kanban
         text: Non personnalisé et parasité par de nombreuses options inutiles.
@@ -141,7 +143,7 @@ blocks:
       - icon: shield-check
         title: Pour sa sécurité
         text: >-
-          Plus de Wordpress ni d’extensions à surveiller : le site ne craint plus les failles qui les visent, et l’office n’a plus de mises à jour urgentes à gérer.
+          Plus de WordPress ni d’extensions à surveiller : le site ne craint plus les failles qui les visent, et l’office n’a plus de mises à jour urgentes à gérer.
 
   # Counts checked in the 14pyramides repo on 2026-11-20: 6 expertises and 16 persons per language,
   # fr and en; 69 posts per language
@@ -184,7 +186,7 @@ blocks:
     heading:
       title: Un espace d’administration sur mesure
       text: >-
-        Fini l’admin Wordpress compliqué et parasité par des fonctionnalités inutiles à l’office. Place à un admin dédié et simplifié pour 14 Pyramides, construit avec Decap CMS.
+        Fini l’admin WordPress compliqué et parasité par des fonctionnalités inutiles à l’office. Place à un admin dédié et simplifié pour 14 Pyramides, construit avec Decap CMS.
     background: true
     grid: medium
     offset: center
@@ -228,7 +230,7 @@ blocks:
         limit: 100
 
   # Replaces the "Comparaison technique" title and its two charts, as in jeantet.md. Home page,
-  # mobile. Wordpress: PageSpeed (Lighthouse 13.5.0), 2026-10-17, and for the Speed Index a local
+  # mobile. WordPress: PageSpeed (Lighthouse 13.5.0), 2026-10-17, and for the Speed Index a local
   # Lighthouse 13.5.0 run the same day. Lawyerify: PageSpeed report rpy5md65b1 of the live site,
   # 2026-11-20 (Lighthouse 13.6.0).
   # - total 4613 -> 587 KiB: 87 % less, 7.9 times lighter (4.5 MiB -> 0.57 MiB)

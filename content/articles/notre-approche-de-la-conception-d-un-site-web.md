@@ -173,7 +173,7 @@ blocks:
       src: https://res.cloudinary.com/uncinq/image/upload/v1758116279/37.Password_hpkt9h.svg
   
   - type: quote
-    quote: « 42% des sites Wordpress ont des problèmes de sécurité en 2022 »
+    quote: « 42% des sites WordPress ont des problèmes de sécurité en 2022 »
     author:
       title: Patchstack
       text: State of WordPress Security In 2022
@@ -205,7 +205,7 @@ blocks:
       Le choix des outils pour le développement d’un site Web est une étape cruciale, car il peut avoir un impact significatif sur les précédents points.
 
 
-      Pour un site vitrine ou non applicatif, préférez des solutions modernes Jamstack ([comme notre solution Hugolify](/notre-solution-et-produits/hugolify/)) plutôt qu’utiliser des CMS comme Wordpress, Drupal ou Joomla.
+      Pour un site vitrine ou non applicatif, préférez des solutions modernes Jamstack ([comme notre solution Hugolify](/notre-solution-et-produits/hugolify/)) plutôt qu’utiliser des CMS comme WordPress, Drupal ou Joomla.
 
 
       Pour un site e-commerce, préférez une solution SAAS comme Shopify plutôt que des solutions comme Prestashop, Magento ou WooCommerce. La maintenance et la sécurité seront dans ce cas déléguées.

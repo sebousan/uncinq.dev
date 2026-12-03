@@ -4,14 +4,14 @@ draft: false
 date: 2023-06-01T08:34:08.410Z
 slug: venn-capital-migration-wordpress-hugo
 title: Venn Capital
-description: Migration d’un site Wordpress vers Hugolify.
+description: Migration d’un site WordPress vers Hugolify.
 seo:
   image: https://res.cloudinary.com/uncinq/image/upload/v1759153177/venn-capital-share_a9ssvj.png
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1759153177/venn-capital-logo_zm6o67.svg
 hero:
   surtitle: Étude de cas
-  title: Venn Capital, migration d’un site Wordpress vers Hugolify
+  title: Venn Capital, migration d’un site WordPress vers Hugolify
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759153177/venn-capital-logo_zm6o67.svg
 casestudies_services: capitalify
@@ -30,10 +30,10 @@ blocks:
       title: État des lieux
       text:
         La précédente version du site a été créée grâce au système de gestion de
-        contenu Wordpress avec un thème acheté sur la marketplace. Ce logiciel
+        contenu WordPress avec un thème acheté sur la marketplace. Ce logiciel
         écrit en PHP repose sur une base de données MySQL. Cela implique un
         hébergement sur serveur Apache et une maintenance quotidienne du
-        système, de Wordpress, du thème et de ses plugins. \
+        système, de WordPress, du thème et de ses plugins. \
 
         Aucun contenu ne sera gardé.
     column: 4
@@ -51,7 +51,7 @@ blocks:
       - title: Chronophage
         icon: hourglass
         text:
-          Maintenance quotidienne du système, de Wordpress, du thème et de ses
+          Maintenance quotidienne du système, de WordPress, du thème et de ses
           plugins.
       - title: Espace admin
         icon: kanban
@@ -232,7 +232,7 @@ blocks:
               'Transférés au total'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [130, 94.5, 4300, 4400],
               fill: true,
               backgroundColor: '#0675c4'
@@ -260,7 +260,7 @@ blocks:
               'Requêtes au total'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [13, 12, 20, 71],
               backgroundColor: '#0675c4'
             }, {
@@ -285,7 +285,7 @@ blocks:
               'Kwh'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [113.43,296],
               backgroundColor: '#0675c4'
             }, {
@@ -310,7 +310,7 @@ blocks:
               'Desktop'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [6.80,1.40],
               backgroundColor: '#0675c4'
             }, {
@@ -332,7 +332,7 @@ blocks:
     background: true
     images:
       - src: https://res.cloudinary.com/uncinq/image/upload/v1759153178/venn-capital-screenshot-admin-wp_xr81rf.png
-        legend: Admin Wordpress de l’ancien site
+        legend: Admin WordPress de l’ancien site
         half: true
       - src: https://res.cloudinary.com/uncinq/image/upload/v1759153177/venn-capital-screenshot-admin-hugolify_b7miho.png
         legend: Admin Hugolify dédié à Venn Capital
@@ -383,7 +383,7 @@ blocks:
     quote:
       « Un cas d’étude qui nous permet de constater qu’avec Hugolify on a un
       site **trois fois plus rapide** et jusqu’à **onze fois moins énergivore**
-      qu’un Wordpress avec un thème standard. »
+      qu’un WordPress avec un thème standard. »
     author:
       title: Sébastien Moulène
       text: Un Cinq

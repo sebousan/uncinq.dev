@@ -4,14 +4,14 @@ draft: false
 date: 2023-07-04T10:34:08.410Z
 slug: le-52-cabinet-davocats-migration-wordpress-hugo
 title: Le 52, cabinet d’avocats
-description: Migration d’un site Wordpress vers Lawyerify.
+description: Migration d’un site WordPress vers Lawyerify.
 seo:
   image: https://res.cloudinary.com/uncinq/image/upload/v1759149333/le52-share.png
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1759149332/le52-logo.svg
 hero:
   surtitle: Étude de cas
-  title: Le 52, migration d’un site Wordpress vers Lawyerify
+  title: Le 52, migration d’un site WordPress vers Lawyerify
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759149332/le52-logo.svg
 casestudies_services: lawyerify
@@ -31,10 +31,10 @@ blocks:
     heading:
       title: État des lieux
       text:
-        La précédente version du site a été créé grâce au système de gestion de contenu Wordpress.
+        La précédente version du site a été créé grâce au système de gestion de contenu WordPress.
 
 
-        Ce logiciel écrit en PHP repose sur une base de données MySQL. Cela implique un hébergement sur serveur Apache et une maintenance quotidienne du système, de wordpress et de ses plugins.
+        Ce logiciel écrit en PHP repose sur une base de données MySQL. Cela implique un hébergement sur serveur Apache et une maintenance quotidienne du système, de WordPress et de ses plugins.
     column: 4
     items:
       - title: Sécurité
@@ -45,13 +45,13 @@ blocks:
       - title: Chronophage
         icon: hourglass
         text:
-          Maintenance quotidienne du système, de Wordpress, du thème et de ses
+          Maintenance quotidienne du système, de WordPress, du thème et de ses
           plugins.
       - title: Espace admin
         icon: kanban
         text: Non personnalisé et parasité par de nombreuses options inutiles.
   - type: quote
-    quote: « 42% des sites Wordpress ont des problèmes de sécurité en 2022 »
+    quote: « 42% des sites WordPress ont des problèmes de sécurité en 2022 »
     author:
       title: Patchstack
       text: State of WordPress Security In 2022
@@ -67,7 +67,7 @@ blocks:
 
       Ci-contre, une capture d’écran des catégories enregistrées.
     offset: start
-    title: Le wordpress piraté
+    title: Le WordPress piraté
     type: editorial
     image:
       src: https://res.cloudinary.com/uncinq/image/upload/v1759149333/le52-screenshot-category-wordpress.png
@@ -194,7 +194,7 @@ blocks:
     background: true
     images:
       - src: https://res.cloudinary.com/uncinq/image/upload/v1759149333/le52-screenshot-home-wordpress.png
-        legend: Admin Wordpress de l’ancien site
+        legend: Admin WordPress de l’ancien site
         half: true
       - src: https://res.cloudinary.com/uncinq/image/upload/v1759149333/le52-screenshot-home-lawyerify.png
         legend: Admin Lawyerify dédié au cabinet Le 52
@@ -229,7 +229,7 @@ blocks:
               'transférés au total'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [443, 40.8, 784, 1880],
               fill: true,
               backgroundColor: '#0675c4'
@@ -257,7 +257,7 @@ blocks:
               'requêtes au total'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [16, 8, 19, 78],
               backgroundColor: '#0675c4'
             }, {
@@ -282,7 +282,7 @@ blocks:
               'Kwh'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [21.8,57],
               backgroundColor: '#0675c4'
             }, {
@@ -307,7 +307,7 @@ blocks:
               'Desktop'
             ],
             datasets: [{
-              label: 'Wordpress',
+              label: 'WordPress',
               data: [3.9,1.5],
               backgroundColor: '#0675c4'
             }, {
