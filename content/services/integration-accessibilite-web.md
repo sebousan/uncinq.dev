@@ -12,9 +12,9 @@ hero:
   text: Mise en conformité des sites Web aux référentiels d’accessibilité RGAA / WCAG.
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759161875/a11y_fv7pyf.svg
-  cta:
-    text: Découvrir
-    url: "#main"
+  ctas:
+    - text: Découvrir
+      url: "#main"
 blocks:
   - type: informations
     heading:
@@ -27,7 +27,7 @@ blocks:
     column: 3
     items:
       - title: Amélioration de l'expérience utilisateur
-        icon: window-fullscreen
+        icon: app-window
         text: Un site accessible permet à tous, y compris aux personnes en situation de handicap, de naviguer facilement. Cela améliore l’ergonomie et l’utilisabilité du site pour un plus grand nombre de visiteurs.
       - title: Conformité légale
         icon: book
@@ -43,6 +43,36 @@ blocks:
       ### Certifié « Développer des sites Web accessibles » par Acces42
 
       Cette certification professionnelle à l’accessibilité numérique atteste de la bonne connaissance des exigences normatives et techniques nécessaires pour mettre en conformité et maintenir l’accessibilité numérique d’un site ou d’une application.
+
+  - type: faq
+    heading:
+      surtitle: FAQ
+      title: Questions fréquentes sur l’accessibilité Web
+    items:
+      - summary: Qu’est-ce que le RGAA ?
+        text: >-
+          Le Référentiel général d’amélioration de l’accessibilité est le
+          référentiel français, fondé sur les règles internationales WCAG.
+          Il décrit les critères qu’un site doit respecter pour être
+          utilisable par tous, y compris par les personnes en situation de
+          handicap.
+      - summary: Mon site est-il concerné par l’obligation d’accessibilité ?
+        text: >-
+          Les services publics et certaines entreprises y sont tenus par la
+          loi, et l’European Accessibility Act étend cette obligation depuis
+          juin 2025, notamment au commerce en ligne. Dans tous les cas, un
+          site accessible s’adresse à plus de visiteurs.
+      - summary: Pouvez-vous rendre accessible un site existant ?
+        text: >-
+          Oui. Nous relevons les non-conformités au regard du RGAA et des
+          WCAG, puis nous corrigeons le code : structure sémantique,
+          navigation au clavier, contrastes, alternatives textuelles.
+      - summary: Quelle certification avez-vous ?
+        text: >-
+          Nous sommes certifiés « Développer des sites Web accessibles » par
+          Access42. Cette certification professionnelle atteste la
+          connaissance des exigences normatives et techniques de
+          l’accessibilité numérique.
 
   - type: cta
     background: true

@@ -35,13 +35,13 @@ blocks:
     column: 5
     items:
       - title: Sécurité
-        icon: shield-slash
+        icon: shield-off
         text: Pas de plugins ni de base de données, site statique pour une approche low-code.
       - title: Performance
-        icon: speedometer
+        icon: gauge
         text: Focus sur les Core Web Vitals de Google PageSpeed Insight.
       - title: Accessibilité
-        icon: universal-access-circle
+        icon: circle-person-arms-spread
         text: Respect du référenciel général d’amélioration d’accessibilité (RGAA).
       - title: Maintenabilité
         icon: hourglass
@@ -94,21 +94,21 @@ blocks:
     heading:
       title: Pourquoi concevoir un site performant ?
     items:  
-      - icon: people
+      - icon: users
         title: Pour vos utilisateurs
         text: "Un site plus léger, c'est une meilleure expérience : les pages se
           chargent rapidement, même sur mobile et même si le réseau n’est pas
           très bon."
-      - icon: graph-up-arrow
+      - icon: trending-up
         title: Pour votre activité
         text:
           Un site Web plus rapide, c'est une meilleure performance business. Cela a
           aussi de nombreux autres impacts positifs.
-      - icon: search-heart
+      - icon: search-check
         title: Pour votre référencement
         text: Un site Web très bien conçu est l’assurance d’être mis en avant par Google
       - title: Pour votre empreinte carbone
-        icon: globe-europe-africa
+        icon: earth
         text:
           En ayant un site Web non énergivore vous réduirez considérablement votre
           impact environnemental.
@@ -184,16 +184,16 @@ blocks:
     items:
       - title: Modules Hugolify
         text: 2 modules créés pour le site Web et 9 modules Hugolify ont été utilisés pour concevoir l’architecture du site Web.
-        icon: git
+        icon: brand:git
       - title: Blocs Hugolify
         text: 5 blocs créés pour le site Web et 8 blocs Hugolify utilisés.
-        icon: puzzle-fill
+        icon: solid:puzzle
       - title: HTML
         text: Un cinquantaine de mini partials ont été overridés.
-        icon: code-slash
+        icon: code
       - title: SASS
         text: Un cinquantaine de micro fichiers SASS ont été overridés ou mergé.
-        icon: filetype-sass
+        icon: brand:sass
 
   - type: datas
     heading:

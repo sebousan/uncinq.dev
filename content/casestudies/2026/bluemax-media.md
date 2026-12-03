@@ -38,12 +38,12 @@ blocks:
     column: 4
     items:
       - title: Sécurité
-        icon: shield-slash
+        icon: shield-off
         text:
           Sans mise à jour de ces solutions, le site Web s’expose grandement aux
           piratages.
       - title: Performance
-        icon: exclamation-diamond
+        icon: triangle-exclamation-point
         text: Images non optimisées, une seule miniature pesait 2,4 Mo.
       - title: Chronophage
         icon: hourglass
@@ -96,17 +96,17 @@ blocks:
     heading:
       title: Pourquoi améliorer ces critères ?
     items:
-      - icon: people
+      - icon: users
         title: Pour vos utilisateurs
         text: "Un site plus léger, c'est une meilleure expérience : les pages se
           chargent rapidement, même sur mobile et même si le réseau n’est pas
           très bon."
-      - icon: graph-up-arrow
+      - icon: trending-up
         title: Pour votre activité
         text:
           Un site Web plus rapide, c'est une meilleure performance business. Cela a
           aussi de nombreux autres impacts positifs.
-      - icon: search-heart
+      - icon: search-check
         title: Pour votre référencement
         text: Un site Web très bien conçu est l’assurance d’être mis en avant par Google.
 
@@ -120,7 +120,7 @@ blocks:
         icon: shield-check
         text: Pas de plugins ni de base de données, un site statique pour une approche low-code.
       - title: Légèreté
-        icon: speedometer
+        icon: gauge
         text: Une page d’accueil plus de trente fois plus légère que l’ancienne au chargement.
       - title: Maintenabilité
         icon: hourglass
@@ -137,13 +137,13 @@ blocks:
       text: Une nouvelle architecture pensée autour des projets, des marques et des athlètes.
     items:
       - title: 78 projets
-        icon: collection
+        icon: layers
         text: Classés par type, publicités, contenus, documentaires et films.
       - title: 30 marques
         icon: briefcase
         text: Une page par client, de Salomon à Red Bull.
       - title: 20 athlètes
-        icon: people
+        icon: users
         text: Une page par athlète, de Candide Thovex à Tessa Worley.
       - title: Contenu migré
         icon: files
@@ -248,7 +248,7 @@ blocks:
           isLogo: true
       - title: Sveltia CMS
         image:
-          src: https://res.cloudinary.com/uncinq/image/upload/v1758126005/logo-sveltia-cms_eh8ftl.png
+          src: https://res.cloudinary.com/uncinq/image/upload/v1795040379/sveltia-cms_vi0wwh.svg
           isLogo: true
       - title: Bootstrap
         image:
@@ -277,16 +277,16 @@ blocks:
     items:
       - title: Modules Hugolify
         text: 5 modules Hugolify utilisés, le thème, les projets, leurs tags, leurs types et l’admin.
-        icon: git
+        icon: brand:git
       - title: HTML
         text: 33 templates HTML overridés ou créés.
-        icon: code-slash
+        icon: code
       - title: SASS
         text: 40 fichiers SASS overridés ou créés.
-        icon: filetype-sass
+        icon: brand:sass
       - title: Admin
         text: 7 champs personnalisés pour les vidéos, les photos et les médias.
-        icon: sliders
+        icon: sliders-horizontal
 
   - type: cta
     heading:

@@ -9,9 +9,9 @@ hero:
   title: Optimisation des Core Web Vitals
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759146433/logo-webvitals_r0mveg.png
-  cta:
-    text: Découvrir
-    url: "#main"
+  ctas:
+    - text: Découvrir
+      url: "#main"
 blocks:
   - type: informations
     heading:
@@ -46,6 +46,33 @@ blocks:
     cta:
       text: Découvrir l’audit de performance
       url: "/nos-expertises/audit-performance-site-web-core-web-vitals/"
+
+  - type: faq
+    heading:
+      surtitle: FAQ
+      title: Questions fréquentes sur l’optimisation des Core Web Vitals
+    items:
+      - summary: Quels indicateurs améliorez-vous ?
+        text: >-
+          Les trois Core Web Vitals mesurés par Google : le Largest
+          Contentful Paint (LCP), l’Interaction to Next Paint (INP) et le
+          Cumulative Layout Shift (CLS).
+      - summary: Pourquoi les Core Web Vitals sont-ils importants ?
+        text: >-
+          Ils mesurent l’expérience réelle de vos visiteurs : un site
+          rapide, réactif et stable les retient mieux, et la performance
+          peut influencer votre classement dans les moteurs de recherche.
+      - summary: Faut-il commencer par un audit ?
+        text: >-
+          C’est recommandé : l’[audit de
+          performance](/nos-expertises/audit-performance-site-web-core-web-vitals/)
+          identifie précisément, page par page, les points à corriger avant
+          toute intervention.
+      - summary: Intervenez-vous directement sur le code ?
+        text: >-
+          Oui. Nous modifions directement le code de votre site, jusqu’à
+          atteindre le meilleur score : images optimisées, polices
+          préchargées, CSS allégé, JavaScript réduit et différé.
 
   - type: cta
     background: true

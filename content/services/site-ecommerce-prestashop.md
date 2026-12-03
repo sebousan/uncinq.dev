@@ -10,9 +10,9 @@ hero:
   text: Thème sur mesure, modules et optimisation des performances.
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1792429570/logo-prestashop_svowwn.svg
-  cta:
-    text: Découvrir
-    url: "#main"
+  ctas:
+    - text: Découvrir
+      url: "#main"
 blocks:
   - type: informations
     heading:
@@ -21,10 +21,10 @@ blocks:
     column: 3
     items:
       - title: Open source
-        icon: github
+        icon: brand:github
         text: Le code est libre, vous n’êtes lié à aucun éditeur et gardez la main sur votre boutique.
       - title: Sans commission
-        icon: graph-up-arrow
+        icon: trending-up
         text: La plateforme ne prélève aucun pourcentage sur votre chiffre d’affaires.
       - title: Personnalisable
         icon: puzzle
@@ -38,13 +38,13 @@ blocks:
     column: 3
     items:
       - title: Thème sur mesure
-        icon: window-fullscreen
+        icon: app-window
         text: Nous développons le thème de votre boutique, ou un thème enfant à partir d’un thème existant, conforme aux bonnes pratiques PrestaShop.
       - title: Modules
-        icon: puzzle-fill
+        icon: solid:puzzle
         text: Nous développons des modules spécifiques pour ajouter les fonctionnalités dont votre activité a besoin.
       - title: Performance
-        icon: speedometer2
+        icon: gauge
         text: Nous auditons et optimisons votre boutique pour améliorer ses Core Web Vitals.
         cta:
           text: Audit de performance
@@ -60,6 +60,31 @@ blocks:
     cta:
       text: Découvrir Socle
       url: /notre-solution-et-produits/socle/
+
+  - type: faq
+    heading:
+      surtitle: FAQ
+      title: Questions fréquentes sur PrestaShop
+    items:
+      - summary: Pourquoi choisir PrestaShop ?
+        text: >-
+          PrestaShop est une solution e-commerce open source née en France.
+          Vous restez propriétaire de votre boutique, de vos données et de
+          votre hébergement, et la plateforme ne prélève aucune commission
+          sur vos ventes.
+      - summary: Développez-vous des thèmes sur mesure ?
+        text: >-
+          Oui : un thème sur mesure, ou un thème enfant à partir d’un thème
+          existant, conforme aux bonnes pratiques PrestaShop.
+      - summary: Pouvez-vous développer des modules spécifiques ?
+        text: >-
+          Oui. Nous développons les modules qui ajoutent les fonctionnalités
+          dont votre activité a besoin.
+      - summary: Pouvez-vous améliorer les performances d’une boutique existante ?
+        text: >-
+          Oui. Nous auditons et optimisons votre boutique pour améliorer ses
+          Core Web Vitals, voir l’[audit de
+          performance](/nos-expertises/audit-performance-site-web-core-web-vitals/).
 
   - type: cta
     background: true

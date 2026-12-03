@@ -1,7 +1,7 @@
 ---
 title: Migration de votre site Web vers Hugolify
 weight: 9
-slug: migration-site-web-wordpress-vers-hug
+slug: migration-site-web-wordpress-vers-hugo
 description: Depuis WordPress ou un site sur mesure, en préservant votre contenu et votre référencement.
 image:
   class: filter
@@ -13,9 +13,9 @@ hero:
   image:
     class: filter
     src: https://res.cloudinary.com/uncinq/image/upload/v1758179806/scribble_final_version-66_j94fhb.svg
-  cta:
-    text: Découvrir
-    url: "#main"
+  ctas:
+    - text: Découvrir
+      url: "#main"
 blocks:
   - type: informations
     heading:
@@ -24,7 +24,7 @@ blocks:
     column: 4
     items:
       - title: Performance
-        icon: speedometer2
+        icon: gauge
         text: Des pages beaucoup plus légères, qui se chargent rapidement même sur mobile.
       - title: Sécurité
         icon: shield-check
@@ -44,16 +44,16 @@ blocks:
     column: 4
     items:
       - title: Analyse
-        icon: ui-checks
+        icon: list-checks
         text: Nous passons en revue les contenus, les pages et le référencement de votre site actuel.
       - title: Reprise du contenu
         icon: files
         text: Pages, articles, projets et médias sont exportés puis convertis en Markdown.
       - title: Référencement
-        icon: search-heart
+        icon: search-check
         text: Les anciennes adresses sont redirigées vers les nouvelles pour conserver votre positionnement.
       - title: Mise en ligne
-        icon: cloud-arrow-up
+        icon: cloud-upload
         text: Nous mettons le site en ligne et vous accompagnons dans la prise en main de l’espace admin.
 
   - type: editorial
@@ -79,6 +79,30 @@ blocks:
       - 2026/bluemax-media
       - 2026/14-pyramides-notaires
       - 2023/venn-capital
+
+  - type: faq
+    heading:
+      surtitle: FAQ
+      title: Questions fréquentes sur la migration vers Hugolify
+    items:
+      - summary: Vais-je perdre mon référencement ?
+        text: >-
+          La migration est pensée pour le préserver : les anciennes adresses
+          sont redirigées vers les nouvelles, pour conserver votre
+          positionnement dans les moteurs de recherche.
+      - summary: Mon contenu sera-t-il repris ?
+        text: >-
+          Oui. Pages, articles, projets et médias sont exportés de votre
+          site actuel, puis convertis en Markdown.
+      - summary: Pourrai-je modifier mon site moi-même ?
+        text: >-
+          Oui, depuis un espace admin dédié et simplifié. À la mise en
+          ligne, nous vous accompagnons dans sa prise en main.
+      - summary: Depuis quels sites pouvez-vous migrer ?
+        text: >-
+          Depuis WordPress ou un site sur mesure. Votre site peut aussi
+          rejoindre l’un de nos [six produits
+          métiers](/notre-solution-et-produits/) construits sur Hugolify.
 
   - type: cta
     background: true

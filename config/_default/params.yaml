@@ -7,20 +7,23 @@ analytics:
 
 # Website
 animation: true
-bootstrap:
-  alert: false
-  carousel: false
-  collapse: false
-  dropdown: false
-  modal: false
-  offcanvas: true
-  popover: false
-  scrollspy: false
-  tab: false
-  toast: false
-  tooltip: false
 chart:
   color: white
+
+# Blocks
+# Figures and pricing tiles stack on a phone, as on the v1 site; the other
+# grids still scroll sideways there. A FAQ reads in a medium, centred column.
+blocks:
+  comparison:
+    ui:
+      scrollsnap: false
+  datas:
+    ui:
+      scrollsnap: false
+  faq:
+    ui:
+      grid: medium
+      offset: center
 
 # Images
 image:

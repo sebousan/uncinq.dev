@@ -34,25 +34,21 @@ blocks:
   - type: informations
     background: false
     heading:
-      title: Nous suivre sur les réseaux sociaux
+      title: En savoir plus
     column: 4
     items:
       - title: Github
-        icon: github
+        icon: brand:github
+        text: Nos projets Open Source
         cta:
           text: Nous suivre
           blank: true
-          url: https://github.com/hugolify
+          url: https://github.com/uncinq
       - title: Linkedin
-        icon: linkedin
+        text: Suivre notre actualité
+        icon: brand:linkedin
         cta:
           text: Nous suivre
           blank: true
           url: https://www.linkedin.com/company/un-cinq
-      - title: Twitter
-        icon: twitter
-        cta:
-          text: Nous suivre
-          blank: true
-          url: https://twitter.com/uncinq
 ---

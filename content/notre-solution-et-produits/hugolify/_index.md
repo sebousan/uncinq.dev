@@ -30,16 +30,16 @@ blocks:
     items:
       - title: Performant
         text: Un site Web ultra rapide pour un accès même avec une connexion faible.
-        icon: speedometer2
+        icon: gauge
       - title: Sécurisé
         text: Pas de base de données, de plugins, de spam, de virus…
         icon: shield-check
       - title: Accessible à tous
         text: Rendez votre site Web accessible aux personnes handicapées.
-        icon: universal-access-circle
+        icon: circle-person-arms-spread
       - title: Eco-conçu
         text: Un site Web conçu pour générer qu’une faible émition de carbone.
-        icon: tree
+        icon: tree-deciduous
       - title: Responsive
         text: Smartphone, tablet, ordinateur portable ou de bureau…
         icon: phone
@@ -48,20 +48,18 @@ blocks:
         icon: heart
       - title: SEO friendly
         text: Un code respectueux des standards et de la sémantique pour un réferencement naturel optimisé.
-        icon: search-heart
+        icon: search-check
       - title: Pérenne
         text: Un site Web fait pour durer, intemporel.
-        icon: clock-history
+        icon: rotate-ccw-clock
 
-  - type: figure
+  - type: embed
     background: true
     grid: medium
     offset: center
-    figure:
-      screenshot: true
-      src: https://res.cloudinary.com/uncinq/image/upload/v1759154195/hugolify-screenshot_ycim2y.png
-      alt: Capture d’écran du site Hugolify
-      legend: Site Web de Hugolify
+    embed: <iframe width="560" height="315"
+      src="https://www.youtube.com/embed/m-yI8IIFog0" title="What is Hugolify? Explained in 3 minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write;
+      encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     footing:
       ctas:
         - blank: true
@@ -93,15 +91,17 @@ blocks:
     offset: center
     figure:
       screenshot: true
-      src: https://res.cloudinary.com/uncinq/image/upload/v1758126305/screenshot-hugolify-decapcms-home_ynatqv.png
-      alt: Capture d’écran de l’espace admin de Hugolify avec Decap CMS
-      legend: Exemple d’espace admin de Hugolify avec Decap CMS
+      src: https://res.cloudinary.com/uncinq/image/upload/v1794648464/screenshot-sveltiacms-home_hilyka.png
+      alt: Capture d’écran de l’espace admin de Hugolify avec Sveltia CMS
+      legend: Exemple d’espace admin de Hugolify avec Sveltia CMS
 
   - type: informations
     heading:
       surtitle: stack
-      title: Développé avec Hugo, il s’appuie sur Bootstrap ou Socle et intègre plusieurs Headless CMS.
-      text: Bootstrap est proposé par défaut. [Socle](/notre-solution-et-produits/socle/), notre fondation CSS sans framework, permet de construire votre propre design system.
+      title: Développé avec Hugo, il s’appuie sur un design system Socle et intègre plusieurs Headless CMS.
+      text: >-
+          [Socle](/notre-solution-et-produits/socle/), notre fondation CSS sans framework, permet de construire votre propre design system.
+          Bootstrap est également proposé pour gérer le CSS et le JS.
     column: 4
     items:
       - title: Hugo
@@ -113,24 +113,24 @@ blocks:
           blank: true
           text: Voir le site de Hugo
           url: https://www.gohugo.io
-      - title: Bootstrap
-        text: Framework front open source le plus utilisé depuis des années.
-        image:
-          src: https://res.cloudinary.com/uncinq/image/upload/v1758128591/logo-bootstrap-5_h3gtgt.svg
-          isLogo: true
-        cta:
-          blank: true
-          text: Voir le site de Bootstrap
-          url: https://getbootstrap.com
-      - title: Decap CMS
+      - title: Sveltia CMS
         text: CMS open source très léger et ne nécessitant pas d’installation.
         image:
-          src: https://res.cloudinary.com/uncinq/image/upload/v1758125974/logo-decap-cms_s1xnvt.svg
+          src: https://res.cloudinary.com/uncinq/image/upload/v1795040379/sveltia-cms_vi0wwh.svg
           isLogo: true
         cta:
           blank: true
-          text: Voir le site de Decap CMS
-          url: https://decapcms.org
+          text: Voir le site de Sveltia CMS
+          url: https://sveltiacms.app/
+      - title: Socle
+        text: Un design system modulaire, performant et éco-conçu pour construire rapidement et facilement un site Web de grande qualité.
+        image:
+          src: https://res.cloudinary.com/uncinq/image/upload/v1796218493/logo-Socle_i6vwbt.svg
+          isLogo: true
+        cta:
+          blank: true
+          text: Voir le site de Socle
+          url: https://socle.uncinq.dev/
 
   - type: selected-casestudies
     section: casestudies
