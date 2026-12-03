@@ -51,10 +51,10 @@ blocks:
     # Lighthouse (19 s with curl)
     items:
       - title: Sécurité
-        icon: shield-slash
+        icon: shield-off
         text: Au moins 13 extensions, autant de portes d’entrée sans mises à jour régulières.
       - title: Performance
-        icon: exclamation-diamond
+        icon: triangle-exclamation-point
         text: Plus de 5 Mo transférés au chargement de la page d’accueil, dont 4 Mo pour l’anti-spam des formulaires, et un serveur qui mettait plus de 6 s à renvoyer la page des avocats.
       - title: Chronophage
         icon: hourglass
@@ -116,22 +116,22 @@ blocks:
     # BBC: web.dev, "Why does speed matter?", checked on 2026-11-19. The often-quoted Google figure
     # (bounce +32 % from 1 to 3 s) lost its source: the Think with Google page now redirects.
     items:
-      - icon: people
+      - icon: users
         title: Pour les clients du cabinet
         text: >-
           La moitié sont à l’international : un site léger s’affiche vite, même sur mobile et en déplacement.
-      - icon: graph-up-arrow
+      - icon: trending-up
         title: Pour son activité
         text: >-
           Chaque seconde compte : {{<  blank_link text=`la BBC perdait 10 % de visiteurs en plus` link=`https://web.dev/articles/why-speed-matters` >}} pour chaque seconde de chargement supplémentaire.
-      - icon: search-heart
+      - icon: search-check
         title: Pour son référencement
         text: >-
           Google tient compte de la vitesse, de la réactivité et de la stabilité des pages, les Core Web Vitals, pour classer ses résultats.
       # RSE, social side. No PageSpeed score here: Lighthouse only checks a few accessibility criteria
       # automatically. The improvement is on all the RGAA criteria (the user, 2026-11-19); skip link
       # "Contenu principal" and pause button on the hero video checked on the live home page
-      - icon: universal-access-circle
+      - icon: circle-person-arms-spread
         title: Pour l’accessibilité
         text: >-
           Volet social de la RSE : une accessibilité nettement améliorée sur l’ensemble des critères du RGAA, le référentiel français, du lien d’évitement au bouton pause de la vidéo.
@@ -148,7 +148,7 @@ blocks:
         text: >-
           Volet environnemental de la RSE : jusqu’à 8 Mo de moins à chaque page vue. Moins de données à transporter, moins de serveurs sollicités : un site plus sobre, qui consomme moins d’énergie.
       # Security: no PHP, MySQL or plugins on the new site, see "État des lieux" and the Patchstack
-      # quote above; shield-check answers the shield-slash of the old site's "Sécurité" card
+      # quote above; shield-check answers the shield-off of the old site's "Sécurité" card
       - icon: shield-check
         title: Pour sa sécurité
         text: >-
@@ -171,10 +171,10 @@ blocks:
         icon: briefcase
         text: Une page par expertise, avec ses avocats et ses actualités.
       - title: 134 avocats
-        icon: people
+        icon: users
         text: Une fiche dédiée pour chaque avocat, associés, counsels et collaborateurs.
       - title: 4 langues
-        icon: translate
+        icon: languages
         text: Le site est disponible en français, en anglais (en allemand et en chinois bientôt).
       - title: Contenu migré
         icon: files
