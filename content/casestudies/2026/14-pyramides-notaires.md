@@ -53,10 +53,10 @@ blocks:
         Wordpress, écrit en PHP, repose sur une base de données MySQL, ce qui implique un hébergement compatible.
     items:
       - title: Sécurité
-        icon: shield-slash
+        icon: shield-off
         text: Des extensions pour les cookies, les formulaires et l’anti-spam, autant de portes d’entrée sans mises à jour régulières.
       - title: Performance
-        icon: exclamation-diamond
+        icon: triangle-exclamation-point
         text: Plus de 4,5 Mo transférés au chargement de la page d’accueil, et un code HTML de 1,3 Mo, alourdi par deux images intégrées.
       - title: Chronophage
         icon: hourglass
@@ -112,22 +112,22 @@ blocks:
     heading:
       title: Pourquoi améliorer ces critères ?
     items:
-      - icon: people
+      - icon: users
         title: Pour les clients de l’office
         text: >-
           Investisseurs, promoteurs, entreprises ou familles : un site léger s’affiche vite, même sur mobile et en déplacement.
-      - icon: graph-up-arrow
+      - icon: trending-up
         title: Pour son activité
         text: >-
           Chaque seconde compte : {{<  blank_link text=`la BBC perdait 10 % de visiteurs en plus` link=`https://web.dev/articles/why-speed-matters` >}} pour chaque seconde de chargement supplémentaire.
-      - icon: search-heart
+      - icon: search-check
         title: Pour son référencement
         text: >-
           Google tient compte de la vitesse, de la réactivité et de la stabilité des pages, les Core Web Vitals, pour classer ses résultats.
       # TODO: confirm the RGAA wording for 14P (written for Jeantet by the user). Checked on the live
       # home page on 2026-11-20: skip link "Contenu principal", 18 focus-visible rules (keyboard
       # navigation), 28 prefers-reduced-motion rules. No PageSpeed score here, see jeantet.md.
-      - icon: universal-access-circle
+      - icon: circle-person-arms-spread
         title: Pour l’accessibilité
         text: >-
           Volet social de la RSE : une accessibilité nettement améliorée au regard des critères du RGAA, le référentiel français, du lien d’évitement à la navigation au clavier.
@@ -156,10 +156,10 @@ blocks:
         icon: briefcase
         text: Foncier et droit public, immobilier des particuliers, organisation et transmission du patrimoine, financement immobilier, immobilier institutionnel, promotion construction.
       - title: 16 associés
-        icon: people
+        icon: users
         text: Une fiche dédiée pour chaque notaire associé.
       - title: Bilingue
-        icon: translate
+        icon: languages
         text: Le site est disponible en français et en anglais.
 
   # Title changed from "Un design system à l’image de l’office", as in jeantet.md: the block above
