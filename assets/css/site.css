@@ -1,0 +1,927 @@
+/* site.css */
+/*
+ * Un Cinq site layer for hugolify-theme-design-system: the v2 counterpart of
+ * assets/sass/site/ and of the hugolify-theme v1 defaults this site was drawn
+ * with. The design system imports it last, after the theme (uncinqify).
+ *
+ * Values that are design decisions live in tokens/site.css; what is here is
+ * what a token cannot say. In the pages layer, which comes after layouts and
+ * components.
+ */
+@layer pages {
+  /* ── Surtitle ───────────────────────────────────────────────────────
+     A white label on a 10% white pill everywhere. The design system mutes it
+     inside the hero, the header and the footer. */
+  .surtitle {
+    --surtitle-color-text: var(--color-text);
+  }
+
+  /* 16px between the label and the title in the hero, 20px in a block */
+  .hero {
+    --heading-surtitle-margin-block-end: var(--size-6);
+  }
+
+  /* ── Balanced lines ─────────────────────────────────────────────────
+     Titles, the hero's text, heading and editorial paragraphs and quotes
+     break into lines of even length. */
+  .heading :is(h1, h2, p),
+  .hero :is(h1, .description),
+  .block-editorial :is(h2, p),
+  .quote blockquote {
+    text-wrap: balance;
+  }
+
+  /* ── Button groups ──────────────────────────────────────────────────
+     Stacked and full width on a phone */
+  @media (max-width: 47.99rem) {
+    .cta {
+      align-items: stretch;
+      flex-direction: column;
+    }
+  }
+
+  /* ── Nav links ──────────────────────────────────────────────────────
+     Bare text: the underline shows on hover and on the current page only.
+     The footer lists keep theirs, and lose it on hover. */
+  .nav a:where(:not(.btn)) {
+    text-decoration-color: transparent;
+
+    &.active {
+      text-decoration-color: currentColor;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        text-decoration-color: currentColor;
+      }
+    }
+  }
+
+  footer[role='contentinfo'] .nav a:where(:not(.btn)) {
+    text-decoration-color: currentColor;
+
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        text-decoration-color: transparent;
+      }
+    }
+  }
+
+  /* ── Header ─────────────────────────────────────────────────────────── */
+  header[role='banner'] {
+    /* The current page is dimmed, not underlined */
+    .main-menu .active {
+      opacity: 0.7;
+      text-decoration-line: none;
+    }
+
+    /* 12px above and below: a 48px button in the 64px bar */
+    .main-menu .nav-item-highlighted .btn {
+      --btn-padding-block: var(--size-12);
+    }
+
+    /* The icon sits on the gutter, its padding outside it */
+    .btn-menu {
+      margin-inline-end: calc(var(--btn-menu-padding-inline) * -1);
+    }
+
+    /* The mobile menu covers the screen in black ($menu-background-color),
+       16px inside, 20px links one under the other; its title is light,
+       with no rule under it, its close button a bare cross */
+    .main-menu.drawer {
+      --drawer-color-background: var(--color-black);
+      --drawer-padding-block: var(--size-16);
+      --drawer-padding-inline: var(--size-16);
+      --drawer-width: 100%;
+      --nav-font-size: var(--size-20);
+      --nav-gap: 0;
+
+      .nav {
+        --nav-item-margin-inline: 0;
+      }
+
+      .header {
+        border-block-end: 0;
+      }
+
+      .header .title {
+        font-weight: var(--font-weight-light);
+      }
+
+      .btn-close {
+        --btn-close-color-background: transparent;
+        --btn-close-color-background-hover: transparent;
+        --btn-close-icon-size: var(--size-24);
+        --btn-close-padding-block: var(--size-4);
+        --btn-close-padding-inline: var(--size-4);
+      }
+
+      /* The highlighted link lines up with the others' text */
+      .nav-item-highlighted {
+        margin-inline: var(--size-16);
+      }
+    }
+  }
+
+  /* ── Footer ─────────────────────────────────────────────────────────── */
+  footer[role='contentinfo'] {
+    /* No credit line on this site */
+    .hugolify {
+      display: none;
+    }
+
+    /* The description stops at 80% of its column, 16px under the logo */
+    .description {
+      margin-block-start: var(--size-16);
+
+      @media (--tablet) {
+        max-width: 80%;
+      }
+    }
+
+    /* Row items are pulled back by their 16px padding: a 16px gap puts the
+       labels 32px apart, Bootstrap's two paddings */
+    .nav-legal {
+      @media (--tablet) {
+        --nav-gap: var(--size-16);
+      }
+    }
+  }
+
+  /* ── Illustrations ──────────────────────────────────────────────────
+     The drawings are black line art: .filter turns them white on the dark
+     ground. */
+  .filter {
+    filter: invert(1);
+  }
+
+  /* ── Blocks ─────────────────────────────────────────────────────────
+     The first block of the home and a ground block closing the page take
+     twice the padding, the main element's own 10rem moving into the block
+     so its ground runs down to the footer. */
+  /* main's own padding, blocks or not: 5rem above (none on the home),
+     10rem below, both responsive */
+  main {
+    padding-block: var(--block-padding-block) min(calc(2.125rem + 10.5vw), var(--size-160));
+  }
+
+  .home-page main {
+    padding-block-start: 0;
+  }
+
+  .home-page main > .block:first-of-type {
+    padding-block-start: min(calc(2.125rem + 10.5vw), var(--size-160));
+  }
+
+  main:has(> .block-bg:last-child) {
+    padding-block-end: 0;
+  }
+
+  main > .block-bg:last-child:not(.block-editorial:has(img[src$='.svg'])) {
+    padding-block-end: min(calc(2.125rem + 10.5vw), var(--size-160));
+  }
+
+  /* A block right after a plain container (a list) is 5rem below it */
+  main > .container + .block {
+    margin-block-start: var(--block-padding-block);
+  }
+
+  /* Blocks follow each other with no gap on a large screen; on a phone an
+     editorial block keeps one block padding under it. */
+  @media (max-width: 47.99rem) {
+    body:not(.page-casestudies) .block-editorial:not(:last-child) {
+      margin-block-end: var(--block-padding-block);
+    }
+  }
+
+  /* An editorial block sits flush with its neighbours when its picture is
+     an illustration, and takes the block padding around a photo or a
+     screenshot. The picture has no ground of its own; the text sits 8px
+     under the title and 16px above the button. */
+  .block-editorial {
+    padding-block: 0;
+
+    &:not(:has(img[src$='.svg'])) {
+      padding-block: var(--block-padding-block);
+    }
+
+    .media {
+      --media-color-background: transparent;
+    }
+
+    .paragraph {
+      gap: 0;
+
+      .heading {
+        margin-block-end: var(--size-8);
+      }
+
+      .text {
+        margin-block-end: var(--size-16);
+      }
+    }
+  }
+
+  /* The informations cards: a short row centred, the button an arrowed
+     link like the footer's */
+  .block-informations {
+    .items {
+      justify-content: center;
+    }
+
+    .item .btn {
+      --btn-color-background: transparent;
+      --btn-color-background-hover: transparent;
+      --btn-color-border: transparent;
+      --btn-color-border-hover: transparent;
+      --btn-color-text: var(--color-text);
+      --btn-color-text-hover: var(--color-text);
+      --btn-color-text-decoration: currentColor;
+      --btn-color-text-decoration-hover: currentColor;
+      --btn-font-size: var(--size-12);
+      --btn-shadow: none;
+      --btn-shadow-hover: none;
+
+      margin-inline-start: calc(var(--btn-padding-inline) * -1);
+    }
+  }
+
+  /* A logo sits on the media ground */
+  .block-informations .item .media-logo {
+    --media-color-background: var(--color-background-media);
+  }
+
+  /* The informations cards: the 32px icon on a 48px line, 24px above and
+     below it */
+  .block-informations .item .media-icon {
+    aspect-ratio: auto;
+    height: auto;
+    margin: 0;
+    padding: var(--size-24) var(--size-8);
+    width: auto;
+
+    .icon {
+      margin-block: var(--size-8);
+    }
+  }
+
+  /* Services: four columns, a short row centred. The logo sits in a 5:3
+     box, inset by 15% on every side. */
+  .items:is(.services, .casestudies) {
+    row-gap: var(--size-40);
+
+    @media (--tablet) {
+      row-gap: var(--size-80);
+    }
+  }
+
+  .items.services {
+    @media (--tablet) {
+      grid-template-columns: repeat(auto-fit, calc((100% - var(--items-gap) * 3) / 4));
+      justify-content: center;
+    }
+  }
+
+  .service .media {
+    --media-ratio: 5 / 3;
+
+    position: relative;
+
+    picture {
+      height: 70%;
+      inset: 15% auto auto 15%;
+      position: absolute;
+      width: 70%;
+    }
+
+    img {
+      height: 100%;
+      object-fit: contain;
+      width: 100%;
+    }
+  }
+
+  /* Case studies: three columns, the logo in a 7:3 box on the page ground,
+     the text flush with the box, the date small and muted above the name. */
+  .block-latest .casestudies {
+    @media (--tablet) {
+      --items-cols: 3;
+    }
+  }
+
+  .casestudy {
+    --item-padding-block-start: var(--size-20);
+    --item-padding-inline: 0;
+
+    .media {
+      --media-color-background: var(--color-background-muted);
+      --media-ratio: 7 / 3;
+
+      .block-bg & {
+        --media-color-background: var(--color-background);
+      }
+
+      position: relative;
+
+      picture {
+        height: 70%;
+        inset: 15% auto auto 15%;
+        position: absolute;
+        width: 70%;
+      }
+
+      img {
+        height: 100%;
+        object-fit: contain;
+        width: 100%;
+      }
+    }
+
+    time {
+      color: var(--color-text-muted);
+      font-size: var(--size-12);
+      margin-block-end: calc(var(--size-5) * -1);
+    }
+  }
+
+  /* Page cards: a muted tile, square picture, 2rem inside, the link to the
+     page underlined. Three to a row, two for the articles, whose line art
+     turns white. */
+  .page {
+    --item-btn-text-decoration: underline;
+    --item-color-background: var(--color-background-muted);
+    --item-padding-block-end: var(--size-32);
+    --item-padding-block-start: var(--size-32);
+    --item-padding-inline: var(--size-32);
+
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        --item-color-background: var(--page-color-background-hover);
+      }
+    }
+
+    .media {
+      --media-color-background: var(--color-background-muted);
+
+      aspect-ratio: 1;
+    }
+
+    /* The button keeps its padding, pulled back to line up with the text */
+    .btn {
+      margin-block-start: var(--size-8);
+      margin-inline-start: calc(var(--size-24) * -1);
+      padding: var(--size-16) var(--size-24);
+    }
+  }
+
+  .items.pages {
+    @media (--tablet) {
+      --items-cols: 3;
+      --items-min-width: 0px;
+    }
+  }
+
+  /* A selection of pages: six to a row from 1200px, 1rem in from the
+     sides, no button */
+  .block-selected {
+    .items.pages {
+      @media (min-width: 75rem) {
+        --items-cols: 6;
+      }
+    }
+
+    .page {
+      --item-padding-inline: var(--size-16);
+
+      .btn {
+        display: none;
+      }
+    }
+  }
+
+  .section-articles {
+    .items.pages {
+      @media (--tablet) {
+        --items-cols: 2;
+      }
+    }
+
+    .page .media img {
+      filter: invert(1);
+    }
+  }
+
+  /* Pricing comparison: no block padding, rounded tiles 24px inside, the
+     pack name at h3 size, the price semibold with its unit small, the
+     features on full-width ruled lines, the badge white */
+  .block.block-comparison {
+    padding-block: 0;
+  }
+
+  .block-comparison .item {
+    border-radius: var(--radius-2xl);
+
+    header {
+      gap: 0;
+      padding: var(--size-24);
+
+      > * {
+        margin-block: 0 var(--size-16);
+
+        &:last-child {
+          margin-block-end: 0;
+        }
+      }
+
+      .title {
+        font-size: var(--font-size-heading-03);
+        margin-block-end: var(--size-8);
+      }
+
+      .badge {
+        --badge-color-background: var(--color-white);
+        --badge-color-text: var(--color-black);
+
+        float: inline-end;
+        font-size: var(--size-12);
+        line-height: var(--line-height-none);
+        margin: 0;
+        padding: 0.35em 1em;
+      }
+    }
+
+    .pricing {
+      font-size: var(--size-20);
+      font-weight: var(--font-weight-semibold);
+
+      i {
+        font-size: var(--size-12);
+        font-style: normal;
+        font-weight: var(--font-weight-semibold);
+      }
+    }
+
+    .content {
+      padding: var(--size-24);
+    }
+
+    :is(ul, li) {
+      max-width: none;
+      width: 100%;
+    }
+
+    ul {
+      padding-inline-start: 0;
+    }
+
+    li {
+      padding-block: var(--size-8);
+    }
+  }
+
+  /* Quotes: centred, eight columns wide from a tablet */
+  .block-quote {
+    --block-quote-align: center;
+
+    .quote {
+      @media (--tablet) {
+        margin-inline: auto;
+        max-width: calc((100% - 11 * var(--gap)) * 8 / 12 + 7 * var(--gap));
+      }
+    }
+  }
+
+  /* A figure's caption reads from the start, 8px under the picture */
+  .block-figure figcaption {
+    margin-block-start: var(--size-8);
+    text-align: start;
+  }
+
+  /* ── Block headings and footings ────────────────────────────────────
+     hugolify-theme v1 centred the heading and the footing of every block on
+     a large screen, two thirds wide, 5rem away from the content (the block
+     gap is part of it). */
+  .block:not(.block-list) .block-content > .footing {
+    margin-block-start: calc(var(--block-padding-block) - var(--block-gap));
+  }
+
+  @media (--tablet-wide) {
+    /* 66% of the screen, less the gutter: v1's heading sat outside the
+       container */
+    .block:not(.block-list) .block-content > :is(.heading, .footing),
+    .block-cta .heading {
+      align-items: center;
+      margin-inline: auto;
+      max-width: calc(66vw - var(--gap));
+      text-align: center;
+
+      > *,
+      p {
+        max-width: none;
+      }
+
+      .cta {
+        justify-content: center;
+      }
+    }
+
+    .block:not(.block-list) .block-content > .heading {
+      margin-block-end: calc(var(--size-80) - var(--block-gap));
+    }
+
+    /* A title block is its heading alone */
+    .block.block-title .block-content > .heading {
+      margin-block-end: 0;
+    }
+  }
+
+  /* ── Call to action ─────────────────────────────────────────────────
+     The site's own cta template (layouts/_partials/blocks/templates/cta.html):
+     the heading 5rem above the centred buttons, 5rem under a block without
+     a card. */
+  .block-cta {
+    .heading {
+      margin-block-end: var(--block-padding-block);
+    }
+
+    .cta {
+      justify-content: center;
+    }
+
+    &:not(.block-cta-bg) {
+      padding-block-end: var(--block-padding-block);
+    }
+  }
+
+  /* With a background: a pale card, dark text and a dark button, 5rem
+     inside and around. Under the pointer the card turns dark. */
+  .block-cta-bg {
+    margin-block: var(--block-padding-block);
+
+    &:last-of-type {
+      margin-block-end: 0;
+    }
+
+    .wrapper {
+      --color-heading: var(--color-black);
+      --color-text: var(--color-black);
+      --btn-color-background: var(--color-black);
+      --btn-color-background-hover: var(--color-white);
+      --btn-color-border: var(--color-black);
+      --btn-color-border-hover: var(--color-white);
+      --btn-color-text: var(--color-white);
+      --btn-color-text-hover: var(--color-black);
+
+      background-color: var(--color-gray-100);
+      border-radius: var(--radius-sm);
+      color: var(--color-text);
+      padding: var(--block-padding-block);
+      position: relative;
+
+      @media (prefers-reduced-motion: no-preference) {
+        transition:
+          background-color var(--duration-normal) var(--easing),
+          color var(--duration-normal) var(--easing);
+      }
+
+      @media (hover: hover) and (pointer: fine) {
+        &:hover {
+          --color-heading: var(--color-white);
+          --color-text: var(--color-white);
+
+          background-color: var(--color-light);
+        }
+      }
+    }
+
+    /* The whole card follows the first button */
+    .btn:first-of-type::after {
+      content: '';
+      inset: 0;
+      position: absolute;
+      z-index: 1;
+    }
+  }
+
+  /* ── Previous and next ──────────────────────────────────────────────
+     5rem above the line and under it, the title in bold behind a chevron,
+     underlined under the pointer. */
+  .pagination-between {
+    --pagination-between-margin-block-start: var(--block-padding-block);
+    --pagination-between-padding-block: var(--block-padding-block);
+    --pagination-between-link-border-radius: 0;
+    --pagination-between-link-color-background-hover: transparent;
+    --pagination-between-link-padding-block: var(--size-32);
+    --pagination-between-link-padding-inline: var(--size-32);
+    --pagination-between-link-shadow-hover: none;
+
+    padding-block-end: 0;
+
+    a {
+      align-items: center;
+      flex-direction: row;
+      gap: var(--size-8);
+      text-decoration: none;
+
+      @media (hover: hover) and (pointer: fine) {
+        &:hover .content > span:last-child {
+          text-decoration: underline;
+        }
+      }
+    }
+
+    .content > span:last-child {
+      font-size: var(--size-20);
+      font-weight: var(--font-weight-bold);
+    }
+
+    .previous a::before,
+    .next a::after {
+      background-color: currentColor;
+      content: '';
+      flex-shrink: 0;
+      height: var(--size-16);
+      mask: var(--icon-chevron) center / var(--size-16) no-repeat;
+      width: var(--size-16);
+    }
+
+    .previous a::before {
+      rotate: 90deg;
+    }
+
+    .next a::after {
+      rotate: -90deg;
+    }
+  }
+
+  /* ── Single pages ───────────────────────────────────────────────────
+     The text column as Bootstrap set it: h2 5rem and h3 2.5rem below what
+     comes before them (responsive), 8px above what follows, paragraphs and lists 1rem
+     apart, lists indented 2rem, lines as long as the column. */
+  :is(.content-body, .container-single .content) {
+    :is(h2, h3, h4) {
+      margin-block: 0 var(--size-8);
+    }
+
+    h2:not(:first-child) {
+      margin-block-start: var(--block-padding-block);
+    }
+
+    h3:not(:first-child) {
+      margin-block-start: min(calc(1.375rem + 1.5vw), var(--size-40));
+    }
+
+    :is(p, ul, ol) {
+      margin-block: 0 var(--size-16);
+      max-width: none;
+    }
+
+    :is(ul, ol) {
+      padding-inline-start: var(--size-32);
+    }
+
+    li {
+      margin-block: 0;
+    }
+  }
+
+  /* The table of contents on three columns, one column in */
+  @media (--tablet-wide) {
+    main .grid > .toc {
+      grid-column: 10 / span 3;
+    }
+  }
+
+  .toc > div > p:first-child {
+    font-size: var(--size-20);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-tight);
+    margin-block: 0 var(--size-8);
+  }
+
+  /* A page title runs on 80% of the width, two thirds from 1200px */
+  main > .container > .heading h1 {
+    @media (--tablet) {
+      max-width: 80%;
+    }
+
+    @media (min-width: 75rem) {
+      max-width: calc(100% * 2 / 3);
+    }
+  }
+
+  /* Site map: section titles at 1.25rem, sections 1rem apart (their lists'
+     margin) */
+  .section-sitemap .content {
+    gap: 0;
+
+    h2 {
+      font-size: var(--size-20);
+    }
+  }
+
+  /* Dates are small everywhere */
+  time {
+    font-size: var(--size-12);
+  }
+
+  /* ── Breadcrumb: a house in front of the home link ───────────────── */
+  .breadcrumb-wrapper li:first-child a {
+    align-items: center;
+    display: inline-flex;
+    gap: var(--size-4);
+
+    &::before {
+      background-color: currentColor;
+      content: '';
+      flex-shrink: 0;
+      height: 1em;
+      mask: var(--icon-home) center / 1em no-repeat;
+      width: 1em;
+    }
+  }
+
+  /* ── Grounds ────────────────────────────────────────────────────────
+     A service or a case study opens on the muted ground, the header bar
+     with it until it sticks. */
+  :is(.page-services, .page-casestudies) {
+    .hero {
+      --hero-color-background: var(--color-background-muted);
+    }
+
+    header[role='banner']:not(.is-sticky) {
+      --header-color-background: var(--color-background-muted);
+    }
+  }
+
+  /* An in-page link in the hero points down, after its label */
+  .hero .btn[href^='#']::after {
+    background-color: currentColor;
+    content: '';
+    flex-shrink: 0;
+    height: var(--size-16);
+    mask: var(--btn-icon) center / var(--size-16) no-repeat;
+    rotate: 90deg;
+    width: var(--size-16);
+  }
+
+  /* ── List block ─────────────────────────────────────────────────────
+     Heading and button on the left, the links on the right as dark tiles:
+     the name in white, the line after it muted and smaller, an arrow in
+     front from 1200px. */
+  .block-list {
+    /* 8px between the tiles and around them, as the collapsed margins of
+       the v1 list */
+    .items {
+      gap: var(--size-8);
+      padding-block: var(--size-8);
+
+      li {
+        margin-block: 0;
+      }
+
+      a {
+        background-color: var(--color-light-muted);
+        border-radius: var(--radius-lg);
+        color: var(--color-text-muted);
+        display: block;
+        font-size: var(--size-14);
+        padding: var(--size-16);
+        text-decoration: none;
+
+        @media (prefers-reduced-motion: no-preference) {
+          transition: background-color var(--duration-normal) var(--easing);
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+          &:hover {
+            background-color: var(--color-light-hover);
+          }
+        }
+
+        @media (min-width: 75rem) {
+          &::before {
+            background-color: currentColor;
+            content: '';
+            display: inline-block;
+            height: var(--btn-icon-size);
+            margin-inline: calc(var(--size-6) * -1) var(--size-8);
+            mask: var(--btn-icon) center / var(--btn-icon-size) no-repeat;
+            vertical-align: calc(var(--size-6) * -1);
+            width: var(--btn-icon-size);
+          }
+        }
+      }
+
+      strong {
+        color: var(--color-text);
+        font-size: var(--size-16);
+        font-weight: var(--font-weight-bold);
+        margin-inline-end: var(--size-8);
+
+        @media (max-width: 63.99rem) {
+          display: block;
+        }
+      }
+    }
+
+    @media (--tablet) {
+      > .container {
+        gap: var(--gap);
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .heading {
+        grid-row: 1;
+      }
+
+      .items {
+        grid-row: 1 / span 3;
+        margin-block-start: var(--size-48);
+      }
+
+      .footing {
+        grid-column: 1;
+        grid-row: 2;
+
+        .cta {
+          justify-content: start;
+        }
+      }
+    }
+  }
+
+  /* ── Hero with a picture ────────────────────────────────────────────
+     On a 12-column grid from a tablet: the picture sets the height (400px
+     at least), 40px clear of the hero's top and bottom edges so a square
+     logo never touches them. Half and half up to 1200px, then the text on
+     six columns and the picture on four, one column in. */
+  .hero-with-image .hero-media picture {
+    display: block;
+  }
+
+  @media (--tablet) {
+    .hero-with-image {
+      --hero-height: auto;
+      --hero-max-height: none;
+      --hero-min-height: 25rem;
+    }
+
+    .hero-with-image .row {
+      column-gap: var(--gap);
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      padding-block: var(--size-60);
+    }
+
+    .hero-with-image .hero-content {
+      grid-column: 1 / span 6;
+      width: auto;
+    }
+
+    .hero-with-image .hero-media {
+      grid-column: 7 / span 6;
+    }
+  }
+
+  @media (min-width: 75rem) {
+    .hero-with-image .hero-media {
+      grid-column: 8 / span 4;
+    }
+  }
+
+  /* ── Home ───────────────────────────────────────────────────────────── */
+  .home-page .hero {
+    /* At least 500px on a phone and 40rem from a tablet, padding included */
+    --hero-home-height: auto;
+    --hero-home-max-height: none;
+    --hero-home-min-height: 31.25rem;
+
+    @media (--tablet) {
+      --hero-home-min-height: 40rem;
+    }
+
+    /* Set on the h1 itself, which restates --font-size-heading and never
+       reads --hero-title-font-size. Bootstrap's responsive size for 4rem. */
+    h1 {
+      --font-size-heading: min(calc(1.525rem + 3.3vw), var(--size-64));
+      line-height: 1.2;
+    }
+
+    .hero-content {
+      align-items: center;
+      margin-inline: auto;
+      text-align: center;
+
+      @media (--tablet) {
+        width: calc(100% * 10 / 12);
+      }
+    }
+
+    .cta {
+      gap: var(--size-16);
+      justify-content: center;
+      margin-block-start: var(--size-12);
+    }
+  }
+}

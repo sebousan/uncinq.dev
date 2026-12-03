@@ -9,9 +9,9 @@ hero:
   title: Développement de site Web dynamique avec Wordpress
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759139800/logo-wordpress_ysry5z.svg
-  cta:
-    text: Découvrir
-    url: "#main"
+  ctas:
+    - text: Découvrir
+      url: "#main"
 blocks:
   - type: informations
     heading:
@@ -24,10 +24,10 @@ blocks:
         icon: calendar-range
       - title: Interactivité
         text: Permet une interactivité avancée avec l'utilisateur, comme les formulaires complexes, les sections de commentaires, et les tableaux de bord personnalisés.
-        icon: person-bounding-box
+        icon: scan-face
       - title: Scalabilité
         text: Peut gérer des fonctionnalités complexes et une personnalisation en fonction de l'utilisateur, mais nécessite des ressources serveur plus importantes.
-        icon: arrows-fullscreen
+        icon: fullscreen
   - type: title
     heading:
       title: WordPress, la plateforme de gestion de contenu la plus populaire au monde
@@ -51,6 +51,35 @@ blocks:
     cta:
       text: Découvrir Socle
       url: /notre-solution-et-produits/socle/
+
+  - type: faq
+    heading:
+      surtitle: FAQ
+      title: Questions fréquentes sur WordPress
+    items:
+      - summary: Quand choisir un site WordPress ?
+        text: >-
+          Quand votre site a besoin d’interactivité avancée ou de contenu
+          personnalisé en temps réel : formulaires complexes, commentaires,
+          tableaux de bord. Pour un site vitrine, un [site statique avec
+          Hugo](/nos-expertises/developpement-de-site-web-statique-avec-hugo/)
+          est plus rapide et plus simple à maintenir.
+      - summary: Utilisez-vous un thème du commerce ?
+        text: >-
+          Non. Nous concevons entièrement le thème de votre site, compatible
+          avec les extensions et conforme aux bonnes pratiques WordPress.
+      - summary: Un site WordPress peut-il être performant ?
+        text: >-
+          Oui. Notre thème sur mesure est optimisé pour une vitesse de
+          chargement rapide, et nous pouvons [auditer les
+          performances](/nos-expertises/audit-performance-site-web-core-web-vitals/)
+          d’un site existant.
+      - summary: Mon site WordPress peut-il partager l’identité de mes autres sites ?
+        text: >-
+          Oui. [Socle](/notre-solution-et-produits/socle/), notre fondation
+          CSS open source, fonctionne aussi avec WordPress : votre thème
+          partage les mêmes design tokens que vos autres sites, boutique en
+          ligne comprise.
 
   - type: cta
     background: true

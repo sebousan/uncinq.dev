@@ -1,6 +1,8 @@
 ---
 isIndex: true
 title: Accueil
+seo:
+  title: Sites Web performants, accessibles et bas carbone
 hero:
   surtitle: Engagements
   title: Nous développons des sites Web pérennes, accessibles à tous et à faible émission de carbone.
@@ -19,16 +21,17 @@ blocks:
     items:
       - title: Performance
         text: Nous mettons tout en œuvre pour rendre le site Web ultra rapide et bas carbone grâce à de nombreux critères de tests.
-        icon: speedometer2
+        icon: gauge
       - title: Sécurité
         text: Nous privilégions des sites Web précompilés ou solutions SaaS.
         icon: shield-check
       - title: Accessible à tous
         text: Grâce à la certification Access42, nos sites Web sont accessibles à tous.
-        icon: universal-access-circle
+        icon: circle-person-arms-spread
       - title: SEO friendly
         text: Un code respectueux des standards et de la sémantique pour un réferencement naturel optimisé.
-        icon: search-heart
+        icon: search-check
+  
   - type: selected-services
     section: services
     background: true
@@ -72,7 +75,7 @@ blocks:
     title: Créateur de Hugolify, le framework Hugo open source embarquant plusieurs headless CMS
     text: Solution pour un Web pérenne, plus simple, plus accessible et à faible émission de carbone.
     image:
-      src: https://res.cloudinary.com/uncinq/image/upload/v1759154195/hugolify-screenshot_ycim2y.png
+      src: https://res.cloudinary.com/uncinq/image/upload/v1794995524/screenshot-hugolify-home_pl9a2y.png
       alt: Capture d’écran du site Hugolify
       screenshot: true
     cta:

@@ -2,12 +2,6 @@
 defaultContentLanguage: fr
 
 ## ADVANCED
-build:
-  buildStats:
-    disableClasses: false
-    disableIDs: true
-    disableTags: false
-    enable: true
 enableRobotsTXT: true
 imaging:
   quality: 90

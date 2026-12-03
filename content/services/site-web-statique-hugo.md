@@ -9,9 +9,9 @@ hero:
   title: Développement de site Web statique avec Hugo
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759139728/logo-hugo_mpfc7g.svg
-  cta:
-    text: Découvrir
-    url: "#main"
+  ctas:
+    - text: Découvrir
+      url: "#main"
 blocks:
   - type: informations
     heading:
@@ -20,10 +20,10 @@ blocks:
     items:
       - title: Simplicité de Gestion
         text: Les sites statiques sont faciles à gérer et à mettre à jour, vous permettant de vous concentrer sur le contenu.
-        icon: sliders
+        icon: sliders-horizontal
       - title: Vitesse et Performance
         text: Les sites statiques se chargent rapidement, offrant une expérience utilisateur exceptionnelle.
-        icon: speedometer2
+        icon: gauge
       - title: Sécurité Améliorée
         text: Moins de complexité signifie une sécurité renforcée, protégeant votre site contre les menaces.
         icon: shield-check
@@ -58,6 +58,32 @@ blocks:
     cta:
       text: Découvrir Socle
       url: /notre-solution-et-produits/socle/
+
+  - type: faq
+    heading:
+      surtitle: FAQ
+      title: Questions fréquentes sur le site Web statique avec Hugo
+    items:
+      - summary: Qu’est-ce qu’un site Web statique ?
+        text: >-
+          Un site dont les pages sont générées à l’avance, au moment de la
+          publication, plutôt qu’à chaque visite. Elles se chargent plus
+          vite, et sans base de données ni extensions à mettre à jour, le
+          site est beaucoup moins exposé aux attaques.
+      - summary: Pourrai-je modifier mon contenu moi-même ?
+        text: >-
+          Oui. Hugolify intègre plusieurs headless CMS : un espace admin
+          vous permet de mettre à jour votre contenu sans toucher au code.
+      - summary: Qu’est-ce que Hugo ?
+        text: >-
+          Un générateur de site statique open source, présenté comme le
+          framework le plus rapide au monde pour créer des sites Web. Il
+          convient aussi bien à un blog qu’à un site professionnel.
+      - summary: Qu’est-ce que Hugolify ?
+        text: >-
+          Notre framework Hugo open source, qui intègre plusieurs headless
+          CMS et garantit une grande qualité de code. [Découvrir
+          Hugolify](/notre-solution-et-produits/hugolify/).
 
   - type: cta
     background: true

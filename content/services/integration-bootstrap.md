@@ -10,9 +10,9 @@ hero:
   title: Intégration avec Bootstrap 3, 4 et 5
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1758128591/logo-bootstrap-5_h3gtgt.svg
-  cta:
-    text: Découvrir
-    url: "#main"
+  ctas:
+    - text: Découvrir
+      url: "#main"
 blocks:
   - type: editorial
     direction: rtl
@@ -59,6 +59,30 @@ blocks:
     cta:
       text: Découvrir Socle
       url: /notre-solution-et-produits/socle/
+
+  - type: faq
+    heading:
+      surtitle: FAQ
+      title: Questions fréquentes sur l’intégration avec Bootstrap
+    items:
+      - summary: Qu’est-ce que Bootstrap ?
+        text: >-
+          L’un des frameworks front-end open source les plus utilisés au
+          monde : une grille, des composants et des utilitaires CSS et
+          JavaScript pour construire des interfaces responsives.
+      - summary: Depuis quand travaillez-vous avec Bootstrap ?
+        text: >-
+          Nous développons avec Bootstrap depuis sa version 3.
+      - summary: Bootstrap alourdit-il un site Web ?
+        text: >-
+          Il peut l’alourdir s’il est chargé en entier. Nous n’importons que
+          les composants utilisés et supprimons le code inutile, pour garder
+          des feuilles de style légères.
+      - summary: Existe-t-il une alternative à Bootstrap ?
+        text: >-
+          Oui : [Socle](/notre-solution-et-produits/socle/), notre fondation
+          CSS open source. Du CSS natif et des design tokens, sans
+          framework, pour un design system sur mesure.
 
   - type: cta
     background: true

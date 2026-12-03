@@ -30,17 +30,17 @@ blocks:
     heading:
       title: Pourquoi concevoir un site Web performant ?
     items:
-      - icon: people
+      - icon: users
         title: Pour vos utilisateurs
         text: "Un site plus léger, c'est une meilleure expérience : les pages se
           chargent rapidement, même sur mobile et même si le réseau n’est pas
           très bon."
-      - icon: graph-up-arrow
+      - icon: trending-up
         title: Pour votre activité
         text:
           Un site Web plus rapide, c'est une meilleure performance business. Cela a
           aussi de nombreux autres impacts positifs.
-      - icon: search-heart
+      - icon: search-check
         title: Pour votre référencement
         text: Un site Web très bien conçu est l’assurance d’être mis en avant par Google.
   - type: quote
@@ -229,12 +229,12 @@ blocks:
         icon: files
       - title: Loading différé des éléments non critique
         text: Les javascripts et fonts sont loadés en defer, la CSS est elle loadée en premier.
-        icon: clock-history
+        icon: rotate-ccw-clock
       - title: Images responsives et format WebP
         text: Utilisation des srcset pour rendre disponible une multitude de formats d’image.
         icon: images
       - title: Cache et compression adéquates
-        icon: file-zip
+        icon: file-archive
         text: Compression GZIP du HTML, CSS et JS ainsi qu’un cache suffisament long des assets.
 
   - type: datas
