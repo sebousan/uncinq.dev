@@ -321,8 +321,6 @@
         --media-color-background: var(--color-background);
       }
 
-      position: relative;
-
       picture {
         height: 70%;
         inset: 15% auto auto 15%;
@@ -506,25 +504,6 @@
   }
 
   @media (--tablet-wide) {
-    /* 66% of the screen, less the gutter: v1's heading sat outside the
-       container */
-    .block:not(.block-list) .block-content > :is(.heading, .footing),
-    .block-cta .heading {
-      align-items: center;
-      margin-inline: auto;
-      max-width: calc(66vw - var(--gap));
-      text-align: center;
-
-      > *,
-      p {
-        max-width: none;
-      }
-
-      .cta {
-        justify-content: center;
-      }
-    }
-
     .block:not(.block-list) .block-content > .heading {
       margin-block-end: calc(var(--size-80) - var(--block-gap));
     }
@@ -550,6 +529,11 @@
 
     &:not(.block-cta-bg) {
       padding-block-end: var(--block-padding-block);
+    }
+
+    /* No external-link marker on its buttons */
+    a[target='_blank']::after {
+      content: none;
     }
   }
 
@@ -594,11 +578,21 @@
       }
     }
 
-    /* The whole card follows the first button */
+    /* The whole card follows the first button. On an external link this
+       ::after also carries css-base's marker: its icon and size are reset,
+       or the overlay would shrink to a masked icon in the corner. The button
+       is a flex container centring its items, and the browser centres an
+       absolute child too: stretch, or the overlay is 0px high. */
     .btn:first-of-type::after {
+      align-self: stretch;
+      background-color: transparent;
       content: '';
+      height: auto;
       inset: 0;
+      margin: 0;
+      mask: none;
       position: absolute;
+      width: auto;
       z-index: 1;
     }
   }
