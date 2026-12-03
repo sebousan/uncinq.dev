@@ -11,8 +11,6 @@ chart:
   color: white
 
 # Blocks
-# Figures and pricing tiles stack on a phone, as on the v1 site; the other
-# grids still scroll sideways there. A FAQ reads in a medium, centred column.
 blocks:
   comparison:
     ui:
@@ -20,10 +18,6 @@ blocks:
   datas:
     ui:
       scrollsnap: false
-  faq:
-    ui:
-      grid: medium
-      offset: center
 
 # Images
 image:

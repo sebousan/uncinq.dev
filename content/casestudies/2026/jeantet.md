@@ -88,7 +88,6 @@ blocks:
 
 
         Les données réelles des visiteurs, collectées par Chrome sur les 28 derniers jours, vont dans le même sens : le site échoue à l’évaluation des [Core Web Vitals](/nos-articles/comprendre-les-core-web-vitals-signaux-web-essentiels-de-google/) de Google. Le plus grand élément de la page met 4,1 s à s’afficher, quand Google recommande moins de 2,5 s.
-    column: 4
     show_color: true
     show_gauge: true
     items:
@@ -110,7 +109,8 @@ blocks:
         limit: 100
 
   - type: informations
-    column: 3
+    ui:
+      column: 3
     heading:
       title: Pourquoi améliorer ces critères ?
     # BBC: web.dev, "Why does speed matter?", checked on 2026-11-19. The often-quoted Google figure
@@ -162,7 +162,6 @@ blocks:
   #   /zh/ answer 404, the site is only in fr and en for now, this block says 4 languages
   - type: informations
     background: true
-    column: 4
     heading:
       title: Un site à l’image du cabinet
       text: Une nouvelle architecture pensée autour des expertises et des avocats du cabinet.
@@ -184,14 +183,11 @@ blocks:
   # Expertises, Secteurs and Actualités, each in desktop and mobile. Title changed from 14P's
   # "à l’image de…", which the block above already uses.
   - type: figure
+    background: true
     heading:
       title: Un design system signé Bonhomme
       text: >-
         Le studio de design {{<  blank_link text=`Bonhomme` link=`https://www.bonhommeparis.com/fr/` >}} a conçu le design system du nouveau site dans Figma : couleurs, typographies, espacements et une bibliothèque de composants. Chaque page, de l’accueil aux actualités, est un assemblage de ces mêmes blocs, déclinés en desktop et en mobile. Le site reste cohérent de bout en bout, et le cabinet l’enrichit lui-même sans jamais sortir de son identité.
-    background: true
-    grid: medium
-    align: center
-    offset: center
     figure:
       src: https://res.cloudinary.com/uncinq/image/upload/v1795089787/screenshot-jeantet-figma_wlhdcd.png
       alt: Capture d’écran du fichier Figma du design system de Jeantet
@@ -217,13 +213,40 @@ blocks:
       title: Un espace d’administration sur mesure
       text: >-
         Fini l’admin Wordpress compliqué et parasité par des fonctionnalités inutiles au cabinet. Place à un admin dédié et simplifié pour Jeantet, où chaque type de contenu a sa collection, des actualités aux distinctions.
-    grid: medium
-    offset: center
     figure:
       src: https://res.cloudinary.com/uncinq/image/upload/v1795093839/screenshot-jeantet-admin_tvl6ll.png
       alt: Capture d’écran de l’admin Sveltia CMS de Jeantet, avec ses collections pages, expertises, actualités, personnes et distinctions
       legend: Admin Lawyerify dédié à Jeantet, dans Sveltia CMS
       screenshot: true
+
+  # SEO and GEO work with MethodeWeb (the user, 2026-12-03). Checked in the jeantet repo and on the
+  # live site on 2026-12-03:
+  # - nav: <nav> with an aria-label for the main menu, breadcrumb, pagination and footer (ce630473);
+  #   without JavaScript, level 2 of the main menu opens on hover and keyboard focus (90920b0d)
+  # - headings: semantic h1/h2/h3 across layouts, decorative titles turned into paragraphs (86396ba2,
+  #   3dd1cc57, adf8130f). Not "un seul h1": /actualites/categories/ and its terms, indexed, still
+  #   have two (the hero's and the filter's), as have the noindex taxonomies
+  # - noindex: cascade in hugo.yaml for authors, persons_awards/expertises/sectors/statutes,
+  #   posts_areas/expertises/sectors, also out of sitemap.xml (516048c6); X-Robots-Tag on
+  #   /design-system/ (e81d0b5b); offices not rendered at all. Post categories stay indexed.
+  # - schema.org JSON-LD: LegalService (2 addresses, foundingDate 1924, award, sameAs Chambers and
+  #   Legal 500, knowsAbout 15 expertises), ProfilePage + Person per lawyer (jobTitle, knowsAbout,
+  #   alumniOf, hasCredential, workLocation), Service per expertise, BlogPosting per post,
+  #   BreadcrumbList, CollectionPage + ItemList, VideoObject (3e406a89, baec5d1b)
+  # - no llms.txt: data/llms.yml is empty and /llms.txt answers 404, so the text does not mention it
+  # No cards: a quote block with a heading, the DG's quote under the text (the user, 2026-12-03)
+  - type: quote
+    background: true
+    heading:
+      title: Un référencement pensé avec MethodeWeb
+      text: >-
+        L’ancien site affichait déjà 100 en référencement dans Lighthouse, mais ce score ne vérifie que quelques bases techniques. Avec l’agence {{<  blank_link text=`MethodeWeb` link=`https://www.methodeweb.com/` >}}, le travail est allé bien plus loin, pour les moteurs de recherche (SEO) comme pour les IA génératives (GEO).
+
+    quote: >-
+      « Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. »
+    author:
+      title: Diana Stagel
+      text: MéthodeWeb
 
   # PageSpeed Insights (Lighthouse 13.6.0), mobile, 2026-11-19 18:37, after the accessibility fixes,
   # report muj2nr2fo4: 100 everywhere, on mobile and on desktop. Mobile metrics: FCP 1.1 s, LCP 1.6 s,
@@ -237,7 +260,6 @@ blocks:
       title: Analyse du nouveau site du cabinet
       text: >-
         Même test, sur la page d’accueil du nouveau site conçu avec Lawyerify. Voici, ci-dessous, {{<  blank_link text=`le résultat sur Google PageSpeed` link=`https://res.cloudinary.com/uncinq/image/upload/v1795110570/muj2nr2fo4-pagespeed-fullpage-jeantet_kdpgje.png` >}} sur mobile, mesuré le 19 novembre 2026, au lendemain de la mise en ligne : 100 sur 100 partout, sur mobile comme sur ordinateur.
-    column: 4
     show_color: true
     show_gauge: true
     items:
@@ -287,7 +309,6 @@ blocks:
       title: Quatre fois plus léger, quatre fois plus rapide
       text: >-
         Et pourtant, le nouveau site est bien plus ambitieux : une vidéo ouvre sa page d’accueil. Voici la comparaison chiffrée de cette page sur mobile, grâce aux données de Google Lighthouse. Pour les deux sites, ce sont les médianes de trois mesures du 18 novembre 2026, le jour de la mise en ligne.
-    column: 4
     show_gauge: false
     # No minus sign: the titles carry the direction ("en moins", "en plus"), so every gauge reads as
     # a gain. A "+" in front of a reduction would read as an increase.
@@ -313,38 +334,10 @@ blocks:
         limit: 100
         text: 100 sur 100 dans Google PageSpeed, contre 63.
 
-  # SEO and GEO work with MethodeWeb (the user, 2026-12-03). Checked in the jeantet repo and on the
-  # live site on 2026-12-03:
-  # - nav: <nav> with an aria-label for the main menu, breadcrumb, pagination and footer (ce630473);
-  #   without JavaScript, level 2 of the main menu opens on hover and keyboard focus (90920b0d)
-  # - headings: semantic h1/h2/h3 across layouts, decorative titles turned into paragraphs (86396ba2,
-  #   3dd1cc57, adf8130f). Not "un seul h1": /actualites/categories/ and its terms, indexed, still
-  #   have two (the hero's and the filter's), as have the noindex taxonomies
-  # - noindex: cascade in hugo.yaml for authors, persons_awards/expertises/sectors/statutes,
-  #   posts_areas/expertises/sectors, also out of sitemap.xml (516048c6); X-Robots-Tag on
-  #   /design-system/ (e81d0b5b); offices not rendered at all. Post categories stay indexed.
-  # - schema.org JSON-LD: LegalService (2 addresses, foundingDate 1924, award, sameAs Chambers and
-  #   Legal 500, knowsAbout 15 expertises), ProfilePage + Person per lawyer (jobTitle, knowsAbout,
-  #   alumniOf, hasCredential, workLocation), Service per expertise, BlogPosting per post,
-  #   BreadcrumbList, CollectionPage + ItemList, VideoObject (3e406a89, baec5d1b)
-  # - no llms.txt: data/llms.yml is empty and /llms.txt answers 404, so the text does not mention it
-  # No cards: a quote block with a heading, the DG's quote under the text (the user, 2026-12-03)
-  - type: quote
-    background: true
-    heading:
-      title: Un référencement pensé avec MethodeWeb
-      text: >-
-        L’ancien site affichait déjà 100 en référencement dans Lighthouse, mais ce score ne vérifie que quelques bases techniques. Avec l’agence {{<  blank_link text=`MethodeWeb` link=`https://www.methodeweb.com/` >}}, le travail est allé bien plus loin, pour les moteurs de recherche (SEO) comme pour les IA génératives (GEO).
-
-    quote: >-
-      « Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. »
-    author:
-      title: Diana Stagel
-      text: MéthodeWeb
-
   - type: informations
-    column: 6
     background: true
+    ui:
+      column: 6
     heading:
       title: Stack technique du projet
       text: Frameworks et hébergements.
@@ -403,7 +396,6 @@ blocks:
   # Looping, so controls stay on: moving content over 5 s must be pausable (WCAG 2.2.2).
   # Poster: the former home capture, an image/upload URL the theme's Cloudinary partial reads.
   - type: video
-    grid: medium
     video:
       mp4: https://res.cloudinary.com/uncinq/video/upload/v1795180539/jeantet-montage-6s_tb3oms.mp4
       webm: https://res.cloudinary.com/uncinq/video/upload/v1795180544/jeantet-montage-6s_gffboy.webm

@@ -164,5 +164,9 @@
     --btn-menu-icon-size: var(--size-30);
     --btn-menu-padding-block: var(--size-4);
     --btn-menu-padding-inline: var(--size-12);
+
+    /* ── Motion ───────────────────────────────────────────────────────
+       A part fades in on scroll, in place: it does not rise. */
+    --anim-distance: 0;
   }
 }
