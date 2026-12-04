@@ -275,6 +275,13 @@
     }
   }
 
+  /* The logo's media box is positioned and follows the link in the markup,
+     so it would paint over the link's overlay: the overlay goes on top, the
+     whole card is the link. */
+  :is(.service, .casestudy) a.content::before {
+    z-index: 1;
+  }
+
   .items.services {
     @media (--tablet) {
       grid-template-columns: repeat(auto-fit, calc((100% - var(--items-gap) * 3) / 4));
