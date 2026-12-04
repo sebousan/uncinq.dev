@@ -504,25 +504,6 @@
   }
 
   @media (--tablet-wide) {
-    /* 66% of the screen, less the gutter: v1's heading sat outside the
-       container */
-    /* .block:not(.block-list) .block-content > :is(.heading, .footing),
-    .block-cta .heading {
-      align-items: center;
-      margin-inline: auto;
-      max-width: calc(66vw - var(--gap));
-      text-align: center;
-
-      > *,
-      p {
-        max-width: none;
-      }
-
-      .cta {
-        justify-content: center;
-      }
-    } */
-
     .block:not(.block-list) .block-content > .heading {
       margin-block-end: calc(var(--size-80) - var(--block-gap));
     }

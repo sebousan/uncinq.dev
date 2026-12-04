@@ -247,6 +247,8 @@ blocks:
     author:
       title: Diana Stagel
       text: MéthodeWeb
+      image:
+        src: https://res.cloudinary.com/uncinq/image/upload/v1796371347/1764450175723_pijsjv.jpg
 
   # PageSpeed Insights (Lighthouse 13.6.0), mobile, 2026-11-19 18:37, after the accessibility fixes,
   # report muj2nr2fo4: 100 everywhere, on mobile and on desktop. Mobile metrics: FCP 1.1 s, LCP 1.6 s,

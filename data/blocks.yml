@@ -22,6 +22,8 @@ informations:
 quote:
   ui:
     align: center
+    grid: large
+    offset: center
 selected-services:
   ui:
     align: center
