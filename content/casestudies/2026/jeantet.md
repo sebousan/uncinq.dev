@@ -196,7 +196,7 @@ blocks:
 
   - type: quote
     background: true
-    quote: « Une nouvelle collaboration très fructueuse sur ce beau projet. L'implication dans les problématiques contemporaines d'eco-conception et d'accessibilité fait de Un Cinq un partenaire remarquable. »
+    quote: « Une nouvelle synergie très positive sur ce projet. L’intégration rigoureuse des enjeux contemporains de performance, de référencement et d’accessibilité confirme la grande qualité du partenariat avec Un Cinq. »
     author:
       title: Emmanuel Cruellas
       text: Co-fondateur, Bonhomme
