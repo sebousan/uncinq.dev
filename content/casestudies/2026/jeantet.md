@@ -18,7 +18,7 @@ hero:
     src: https://res.cloudinary.com/uncinq/image/upload/v1795006291/logo-jeantet_cysdxk.svg
 casestudies_services: lawyerify
 blocks:
-  # A figure block, as in 14-pyramides-notaires.md: the presentation, then the photo below it
+  # A figure block: the presentation, then the photo below it
   - type: figure
     heading:
       title: Quelques mots sur le cabinet
@@ -243,7 +243,7 @@ blocks:
         L’ancien site affichait déjà 100 en référencement dans Lighthouse, mais ce score ne vérifie que quelques bases techniques. Avec l’agence {{<  blank_link text=`MethodeWeb` link=`https://www.methodeweb.com/` >}}, le travail est allé bien plus loin, pour les moteurs de recherche (SEO) comme pour les IA génératives (GEO).
 
     quote: >-
-      « Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. »
+      « Un client qui cherche un avocat d'affaires n'interroge plus seulement Google, mais aussi ChatGPT ou Claude. Avec Jeantet, l'enjeu était d'être présent partout où se prennent ces décisions. Grâce au socle conçu par Un Cinq, nous avons dépassé le SEO classique pour bâtir un site taillé pour l'ère de l'IA »
     author:
       title: Diana Stagel
       text: MéthodeWeb
