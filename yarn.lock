@@ -28,9 +28,9 @@
   integrity sha512-t74NNtPARZLeMRfof+lYG3/tzLTj8uDm+g41ncpJm9wWePqLoqo3clYa0GAoPTNiiSFCWoL1NcZ+0u/SUKj8Lw==
 
 "@uncinq/component-tokens@^1.11.0":
-  version "1.15.0"
-  resolved "https://registry.yarnpkg.com/@uncinq/component-tokens/-/component-tokens-1.15.0.tgz#6c9cd8121260334fd50a67cb236e3de54ef9fe60"
-  integrity sha512-EwUetSuRj6gsqETUQ7qh+l663EsnqL1Ag+Sq5CYt6we4mlYmeDNGyPj8Cv14CI7cMa32JuGdyBoqBcLZVtZXQw==
+  version "1.16.0"
+  resolved "https://registry.yarnpkg.com/@uncinq/component-tokens/-/component-tokens-1.16.0.tgz#65a0521b118a6d881379113ea3c9d1b472034b80"
+  integrity sha512-VaM118MsP3smLEZbo0EuvaMrVEpUE1NxJMw6H4rhEt54QdmiyqCG4xCnqGfRDA21OR0vPKCcDEVyrfo1sDwz6w==
 
 "@uncinq/css-base@^1.0.0":
   version "1.15.0"
@@ -38,9 +38,9 @@
   integrity sha512-bMUr/KAg11Mm7VkYhz6+5ZLY8L157YiNXtqemqAB/2yyyBnA+ndV/q6lJDDFHiEf7pZdFwC5E+C2wQ4JLKS6Hw==
 
 "@uncinq/css-components@^1.18.0":
-  version "1.31.3"
-  resolved "https://registry.yarnpkg.com/@uncinq/css-components/-/css-components-1.31.3.tgz#357b2a7e1f3640e00f53643b48752a1f02ab0b54"
-  integrity sha512-28gWNzA4MwfJi6RiRqjc8XnKvMfkZveTLRxreBxpWnsl9IjG3/9Gg00mVGe/cKZwUiIK+hKtB5BYITXsF85oeg==
+  version "1.32.0"
+  resolved "https://registry.yarnpkg.com/@uncinq/css-components/-/css-components-1.32.0.tgz#848f1fbd93600fe64f1d2ecf8e2ca1ebeb709b8b"
+  integrity sha512-i3Pv8DgdQBGX0TGpk6v628p4nptUsXKdX9YRsGZLDnxQNUk6iG9PcdVu/mor4IKW8gBBbVNB3BJ5DPw8hI2dSQ==
 
 "@uncinq/design-tokens@^1.0.0":
   version "1.11.0"
@@ -84,9 +84,9 @@ balanced-match@^1.0.0:
   integrity sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==
 
 baseline-browser-mapping@^2.11.37:
-  version "2.11.41"
-  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.41.tgz#a6c7113e6b56fed236cb5bf341fc3469e3529e74"
-  integrity sha512-yjL/sZCpbpL0ocwmrUe1YFUelyMcifcByF4UYCBDyubFXQRs3lUjo9VoPKdjoFFhmzLAAGNJb1GBBCQJ6B4eyg==
+  version "2.11.43"
+  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.43.tgz#3bcda72f2e83152f0b59707043055ef0406f5331"
+  integrity sha512-eIcauK+vxL4+QPckplIkzxBlJtVec3UlcoOQJIDr43rq+SmUTdfw/qzGx7MqjBYoE5VbwyZU4QYP7qlm9wI+9w==
 
 binary-extensions@^2.0.0:
   version "2.3.0"
@@ -120,9 +120,9 @@ browserslist@^4.29.6:
     update-browserslist-db "^1.4.0"
 
 caniuse-lite@^1.0.30001826, caniuse-lite@^1.0.30001828:
-  version "1.0.30001829"
-  resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001829.tgz#27657d53df825b26b71196e8fca5a00dbccd09aa"
-  integrity sha512-FeVvlaVr3r+cdHIYXyZhtVkqroSYjYaoNxItxQNjusurUE+IqODawDsbzk02HJgi2RdKiaGGFm+EKbXku+yITg==
+  version "1.0.30001832"
+  resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001832.tgz#ef0b302c7724459d5090275426b31353e8a43ed0"
+  integrity sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==
 
 chokidar@^3.3.0:
   version "3.6.0"
@@ -171,9 +171,9 @@ dependency-graph@^1.0.0:
   integrity sha512-cW3gggJ28HZ/LExwxP2B++aiKxhJXMSIt9K48FOXQkm+vuG5gyatXnLsONRJdzO/7VfjDIiaOOa/bs4l464Lwg==
 
 electron-to-chromium@^1.5.486:
-  version "1.5.497"
-  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.497.tgz#e8501f0c66100c66cfb4710b41c075497f042510"
-  integrity sha512-6AOdatCqk0KqRbYrO2+ZfyE6I4ukT07lGc0uXBPapvIg4vZ00hg+8kdO19nL7PVfS2pQBTb9yzdt1efkz02vvw==
+  version "1.5.504"
+  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.504.tgz#f9dca85b437654a7fc6fe695d5932765acb6b9ce"
+  integrity sha512-O0cyU+BBK9YG23S9lMVw0fshIhB/RKuQCs8pgeefj7YltmFlSrqLMDyiQHBP8xWlg+mhdE3lZsmwTrQm9CtTWA==
 
 emoji-regex@^8.0.0:
   version "8.0.0"
