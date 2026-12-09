@@ -31,7 +31,6 @@
     --color-background-muted-hover: oklch(25.2% 0 0); /* #222222 — $secondary_light */
     --color-border: oklch(32.11% 0 0); /* #333333 — $border-color */
     --color-heading: var(--color-white); /* $headings-color */
-    --color-shadow: var(--color-white); /* a shadow on a dark ground is light */
     --color-text: var(--color-white); /* $body-color */
     --color-text-disabled: var(--color-gray-600);
     --color-text-hover: var(--color-white);

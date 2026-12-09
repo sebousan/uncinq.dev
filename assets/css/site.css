@@ -92,7 +92,6 @@
       --drawer-color-background: var(--color-black);
       --drawer-padding-block: var(--size-16);
       --drawer-padding-inline: var(--size-16);
-      --drawer-width: 100%;
       --nav-font-size: var(--size-20);
       --nav-gap: 0;
 
@@ -481,18 +480,6 @@
 
     li {
       padding-block: var(--size-8);
-    }
-  }
-
-  /* Quotes: centred, eight columns wide from a tablet */
-  .block-quote {
-    --block-quote-align: center;
-
-    .quote {
-      @media (--tablet) {
-        margin-inline: auto;
-        max-width: calc((100% - 11 * var(--gap)) * 8 / 12 + 7 * var(--gap));
-      }
     }
   }
 
